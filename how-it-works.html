@@ -101,15 +101,16 @@
       display: flex;
       align-items: center;
       padding: 0 2rem;
-      background: rgba(245,240,232,0.88);
+      background: rgba(245,240,232,0.95);
       backdrop-filter: blur(16px);
       -webkit-backdrop-filter: blur(16px);
-      border-bottom: 1px solid transparent;
-      transition: border-color 0.3s var(--ease-out), background 0.3s var(--ease-out);
+      border-bottom: 1px solid rgba(0,0,0,0.1);
+      transition: border-color 0.3s var(--ease-out), background 0.3s var(--ease-out), box-shadow 0.3s var(--ease-out);
     }
     #nav.scrolled {
-      background: rgba(245,240,232,0.98);
-      border-bottom-color: var(--border);
+      background: rgba(245,240,232,1);
+      border-bottom-color: rgba(0,0,0,0.15);
+      box-shadow: 0 2px 16px rgba(0,0,0,0.08);
     }
     #nav .nav-inner {
       display: flex;
@@ -147,7 +148,7 @@
       align-items: center;
       gap: 0.3rem;
       padding: 0.5rem 0.75rem;
-      color: var(--text-secondary);
+      color: #3a3a3a;
       text-decoration: none;
       font-family: var(--font-body);
       font-size: 0.875rem;
@@ -161,13 +162,13 @@
       white-space: nowrap;
     }
     #nav .nav-links > li > a:hover,
-    #nav .nav-links > li > button:hover,
-    #nav .nav-links > li > a.active {
-      color: var(--text-primary);
-      background: rgba(0,0,0,0.06);
+    #nav .nav-links > li > button:hover {
+      color: #1a1a1a;
+      background: rgba(0,0,0,0.07);
     }
     #nav .nav-links > li > a.active {
       color: var(--brand-accent);
+      background: rgba(26,150,210,0.08);
     }
     .nav-cta-btn {
       background: var(--brand-accent) !important;
@@ -242,7 +243,7 @@
       display: block;
       width: 22px;
       height: 2px;
-      background: var(--text-primary);
+      background: #1a1a1a;
       border-radius: 2px;
       transition: transform 0.3s, opacity 0.3s;
     }
@@ -255,18 +256,20 @@
       top: 68px;
       left: 0;
       right: 0;
-      background: var(--panel);
-      border-bottom: 1px solid var(--border);
+      background: rgba(245,240,232,0.98);
+      border-bottom: 1px solid rgba(0,0,0,0.12);
       z-index: 999;
       padding: 1rem;
       flex-direction: column;
       gap: 0.25rem;
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
     }
     .mobile-nav.open { display: flex; }
     .mobile-nav a {
       display: block;
       padding: 0.7rem 1rem;
-      color: var(--text-secondary);
+      color: #3a3a3a;
       text-decoration: none;
       font-family: var(--font-body);
       font-size: 0.95rem;

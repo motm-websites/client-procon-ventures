@@ -85,7 +85,7 @@ body {
   100% { opacity: 1; }
 }
 
-/* ── NAV ── */
+/* ── NAV (light) ── */
 #nav {
   position: fixed;
   top: 0;
@@ -96,15 +96,16 @@ body {
   display: flex;
   align-items: center;
   padding: 0 2rem;
-  background: rgba(34,34,34,0.6);
+  background: rgba(255,255,255,0.96);
   backdrop-filter: blur(20px);
   -webkit-backdrop-filter: blur(20px);
-  border-bottom: 1px solid transparent;
-  transition: background 0.4s var(--ease-out), border-color 0.4s var(--ease-out);
+  border-bottom: 1px solid rgba(0,0,0,0.10);
+  transition: background 0.4s var(--ease-out), border-color 0.4s var(--ease-out), box-shadow 0.4s var(--ease-out);
 }
 #nav.scrolled {
-  background: rgba(30,30,30,0.96);
-  border-color: var(--panel-border);
+  background: rgba(255,255,255,0.99);
+  border-color: rgba(0,0,0,0.13);
+  box-shadow: 0 2px 16px rgba(0,0,0,0.08);
 }
 #nav .nav-inner {
   display: flex;
@@ -140,7 +141,7 @@ body {
 #nav .nav-links a {
   display: block;
   padding: 0.4rem 0.75rem;
-  color: var(--text-secondary);
+  color: rgba(34,34,34,0.65);
   text-decoration: none;
   font-size: 0.85rem;
   font-weight: 500;
@@ -152,8 +153,8 @@ body {
 }
 #nav .nav-links a:hover,
 #nav .nav-links a:focus-visible {
-  color: var(--brand-fg);
-  background: rgba(255,255,255,0.05);
+  color: #222222;
+  background: rgba(0,0,0,0.05);
 }
 #nav .nav-links a.active {
   color: var(--brand-accent);
@@ -188,7 +189,7 @@ body {
   display: block;
   width: 22px;
   height: 2px;
-  background: var(--brand-fg);
+  background: #222222;
   border-radius: 2px;
   transition: transform 0.3s var(--ease-out), opacity 0.3s;
 }
@@ -202,13 +203,13 @@ body {
     position: fixed;
     top: var(--nav-h);
     left: 0; right: 0;
-    background: rgba(28,28,28,0.98);
+    background: rgba(255,255,255,0.99);
     backdrop-filter: blur(20px);
     flex-direction: column;
     align-items: flex-start;
     gap: 0;
     padding: 1rem 1.5rem 2rem;
-    border-bottom: 1px solid var(--panel-border);
+    border-bottom: 1px solid rgba(0,0,0,0.10);
     transform: translateY(-110%);
     opacity: 0;
     pointer-events: none;
@@ -224,7 +225,13 @@ body {
     padding: 0.75rem 0;
     font-size: 0.95rem;
     border-radius: 0;
-    border-bottom: 1px solid var(--panel-border);
+    border-bottom: 1px solid rgba(0,0,0,0.07);
+    color: rgba(34,34,34,0.7);
+  }
+  #nav .nav-links a:hover,
+  #nav .nav-links a:focus-visible {
+    color: #222222;
+    background: transparent;
   }
   #nav .nav-links .nav-cta { margin-left: 0; margin-top: 1rem; }
 }
