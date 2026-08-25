@@ -1,0 +1,1779 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PV WCS — Chemical-Free Physical Water Conditioning</title>
+<meta name="description" content="PV WCS by Procon Ventures is a chemical-free, salt-free physical water conditioning system that changes how dissolved minerals behave — preventing scale without chemicals, salt, or consumables. Request a technical consultation today.">
+<meta property="og:title" content="PV WCS — Chemical-Free Physical Water Conditioning">
+<meta property="og:description" content="PV WCS by Procon Ventures is a chemical-free, salt-free physical water conditioning system that changes how dissolved minerals behave — preventing scale without chemicals, salt, or consumables.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="<!-- DEPLOY STEP: replace with live absolute URL -->">
+<meta property="og:image" content="<!-- DEPLOY STEP: replace with live absolute image URL -->">
+<meta name="theme-color" content="#222222">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='4' fill='%23ff6900'/><path d='M8 24 L16 8 L24 24' fill='none' stroke='%23e4e4e4' stroke-width='3' stroke-linejoin='round'/></svg>">
+<style>
+/* ── TOKENS ─────────────────────────────────────────────── */
+:root {
+  --brand-bg: #222222;
+  --brand-fg: #e4e4e4;
+  --brand-accent: #ff6900;
+  --brand-accent-hover: #e55d00;
+  --brand-accent-muted: rgba(255,105,0,0.18);
+  --canvas: #1a1a1a;
+  --panel: #2c2c2c;
+  --panel-raised: #323232;
+  --text-primary: #e4e4e4;
+  --text-secondary: #9a9a9a;
+  --border: rgba(255,105,0,0.15);
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --nav-h: 72px;
+}
+
+/* ── RESET ──────────────────────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { overflow-x: hidden; scroll-behavior: smooth; }
+body {
+  overflow-x: hidden;
+  background: var(--canvas);
+  color: var(--text-primary);
+  font-family: 'Georgia', 'Times New Roman', serif;
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ── ENVIRONMENT LAYER ─────────────────────────────────── */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 80% 60% at 10% 20%, rgba(255,105,0,0.04) 0%, transparent 60%),
+    radial-gradient(ellipse 60% 80% at 90% 80%, rgba(255,105,0,0.03) 0%, transparent 60%);
+  pointer-events: none;
+  z-index: 0;
+  animation: env-drift 60s ease-in-out infinite alternate;
+}
+@keyframes env-drift {
+  from { opacity: 0.6; }
+  to   { opacity: 1; }
+}
+
+/* ── TYPOGRAPHY ─────────────────────────────────────────── */
+h1, h2, h3, h4 {
+  font-family: 'Georgia', serif;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+h1 { font-size: clamp(2.2rem, 4.5vw, 3.8rem); }
+h2 { font-size: clamp(1.7rem, 3vw, 2.6rem); }
+h3 { font-size: clamp(1rem, 1.5vw, 1.25rem); }
+p  { font-size: clamp(0.95rem, 1.2vw, 1.05rem); max-width: 70ch; }
+.mono { font-family: 'Courier New', monospace; font-size: 0.75rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-secondary); }
+
+/* ── SKIP LINK ──────────────────────────────────────────── */
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 1rem;
+  background: var(--brand-accent);
+  color: #fff;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  z-index: 9999;
+  font-size: 0.9rem;
+}
+.skip-link:focus { left: 1rem; }
+
+/* ── NAVIGATION ─────────────────────────────────────────── */
+#nav {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  height: var(--nav-h);
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  padding: 0 clamp(1.5rem, 4vw, 3rem);
+  background: rgba(26,26,26,0.85);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.4s var(--ease-out), background 0.4s var(--ease-out);
+}
+#nav.scrolled {
+  border-bottom-color: var(--border);
+  background: rgba(22,22,22,0.97);
+}
+.nav-logo-wrap {
+  height: 40px;
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  margin-right: auto;
+}
+.nav-logo-wrap img {
+  height: 40px;
+  width: auto;
+  object-fit: contain;
+  display: block;
+}
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 0;
+  list-style: none;
+}
+.nav-links > li { position: relative; }
+.nav-links > li > a,
+.nav-links > li > button {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 0.45rem 0.9rem;
+  color: var(--text-secondary);
+  text-decoration: none;
+  font-size: 0.875rem;
+  letter-spacing: 0.02em;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-family: 'Georgia', serif;
+  transition: color 0.25s var(--ease-out);
+  white-space: nowrap;
+}
+.nav-links > li > a:hover,
+.nav-links > li > button:hover,
+.nav-links > li > a.active {
+  color: var(--text-primary);
+}
+.nav-links > li > a.active { color: var(--brand-accent); }
+
+/* dropdown arrow */
+.nav-links > li > button::after {
+  content: '';
+  display: inline-block;
+  width: 0; height: 0;
+  border-left: 4px solid transparent;
+  border-right: 4px solid transparent;
+  border-top: 5px solid currentColor;
+  transition: transform 0.25s var(--ease-out);
+}
+.nav-links > li.open > button::after { transform: rotate(180deg); }
+
+/* dropdown panel */
+.nav-dropdown {
+  position: absolute;
+  top: calc(100% + 8px);
+  left: 50%;
+  transform: translateX(-50%) translateY(-6px);
+  min-width: 220px;
+  background: var(--panel-raised);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 0.5rem 0;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s var(--ease-out), transform 0.2s var(--ease-out);
+  z-index: 100;
+}
+.nav-dropdown a {
+  display: block;
+  padding: 0.55rem 1.2rem;
+  color: var(--text-secondary);
+  font-size: 0.85rem;
+  text-decoration: none;
+  transition: color 0.2s, background 0.2s;
+  white-space: nowrap;
+}
+.nav-dropdown a:hover {
+  color: var(--text-primary);
+  background: rgba(255,105,0,0.08);
+}
+.nav-links > li.open .nav-dropdown {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateX(-50%) translateY(0);
+}
+
+/* CTA in nav */
+.nav-cta {
+  margin-left: 1rem;
+  padding: 0.5rem 1.1rem;
+  background: var(--brand-accent);
+  color: #fff !important;
+  border-radius: 5px;
+  font-size: 0.85rem;
+  letter-spacing: 0.03em;
+  transition: background 0.25s var(--ease-out), transform 0.2s var(--ease-out) !important;
+}
+.nav-cta:hover {
+  background: var(--brand-accent-hover) !important;
+  transform: translateY(-1px);
+}
+
+/* hamburger */
+.nav-hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0.4rem;
+  margin-left: auto;
+}
+.nav-hamburger span {
+  display: block;
+  width: 24px;
+  height: 2px;
+  background: var(--text-primary);
+  border-radius: 2px;
+  transition: transform 0.3s var(--ease-out), opacity 0.3s;
+}
+.nav-hamburger.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+.nav-hamburger.open span:nth-child(2) { opacity: 0; }
+.nav-hamburger.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+/* mobile nav */
+.nav-mobile {
+  display: none;
+  position: fixed;
+  top: var(--nav-h);
+  left: 0; right: 0;
+  background: rgba(22,22,22,0.98);
+  backdrop-filter: blur(20px);
+  padding: 1.5rem clamp(1.5rem, 4vw, 3rem) 2rem;
+  border-bottom: 1px solid var(--border);
+  z-index: 999;
+  flex-direction: column;
+  gap: 0;
+}
+.nav-mobile.open { display: flex; }
+.nav-mobile a, .nav-mobile-section-label {
+  display: block;
+  padding: 0.75rem 0;
+  color: var(--text-secondary);
+  font-size: 1rem;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(255,255,255,0.05);
+  font-family: 'Georgia', serif;
+}
+.nav-mobile a:hover { color: var(--brand-accent); }
+.nav-mobile-section-label {
+  color: var(--brand-accent);
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding-top: 1.25rem;
+  padding-bottom: 0.25rem;
+  border-bottom: none;
+}
+.nav-mobile-cta {
+  margin-top: 1.25rem;
+  padding: 0.85rem 1.5rem;
+  background: var(--brand-accent);
+  color: #fff !important;
+  border-radius: 6px;
+  text-align: center;
+  font-size: 0.95rem;
+  text-decoration: none;
+}
+
+@media (max-width: 900px) {
+  .nav-links, .nav-cta { display: none; }
+  .nav-hamburger { display: flex; }
+}
+
+/* ── BUTTONS ────────────────────────────────────────────── */
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.85rem 2rem;
+  background: var(--brand-accent);
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  font-size: 0.95rem;
+  font-family: 'Georgia', serif;
+  letter-spacing: 0.02em;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background 0.25s var(--ease-out), transform 0.2s var(--ease-out), box-shadow 0.25s var(--ease-out);
+  box-shadow: 0 4px 20px rgba(255,105,0,0.25);
+}
+.btn-primary:hover {
+  background: var(--brand-accent-hover);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 30px rgba(255,105,0,0.35);
+}
+.btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.8rem 1.8rem;
+  background: transparent;
+  color: var(--text-primary);
+  border: 1px solid rgba(228,228,228,0.3);
+  border-radius: 5px;
+  font-size: 0.95rem;
+  font-family: 'Georgia', serif;
+  letter-spacing: 0.02em;
+  cursor: pointer;
+  text-decoration: none;
+  transition: border-color 0.25s var(--ease-out), color 0.25s var(--ease-out), transform 0.2s var(--ease-out);
+}
+.btn-secondary:hover {
+  border-color: var(--brand-accent);
+  color: var(--brand-accent);
+  transform: translateY(-2px);
+}
+@media (pointer: coarse) {
+  .btn-primary, .btn-secondary { min-height: 44px; }
+}
+
+/* ── LAYOUT UTILITIES ───────────────────────────────────── */
+.container {
+  width: 100%;
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 0 clamp(1.5rem, 4vw, 3rem);
+}
+.section-kicker {
+  display: inline-block;
+  font-family: 'Courier New', monospace;
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--brand-accent);
+  margin-bottom: 1rem;
+  opacity: 0;
+  transform: translateY(12px);
+  transition: opacity 0.5s var(--ease-out), transform 0.5s var(--ease-out);
+}
+.section-kicker.in { opacity: 1; transform: translateY(0); }
+
+/* entrance animations */
+.reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.7s var(--ease-out), transform 0.7s var(--ease-out);
+}
+.reveal.in { opacity: 1; transform: translateY(0); }
+.reveal-left {
+  opacity: 0;
+  transform: translateX(-28px);
+  transition: opacity 0.7s var(--ease-out), transform 0.7s var(--ease-out);
+}
+.reveal-left.in { opacity: 1; transform: translateX(0); }
+.reveal-right {
+  opacity: 0;
+  transform: translateX(28px);
+  transition: opacity 0.7s var(--ease-out), transform 0.7s var(--ease-out);
+}
+.reveal-right.in { opacity: 1; transform: translateX(0); }
+
+/* stagger children */
+.stagger > * { opacity: 0; transform: translateY(22px); transition: opacity 0.6s var(--ease-out), transform 0.6s var(--ease-out); }
+.stagger.in > *:nth-child(1)  { opacity: 1; transform: translateY(0); transition-delay: 0ms; }
+.stagger.in > *:nth-child(2)  { opacity: 1; transform: translateY(0); transition-delay: 80ms; }
+.stagger.in > *:nth-child(3)  { opacity: 1; transform: translateY(0); transition-delay: 160ms; }
+.stagger.in > *:nth-child(4)  { opacity: 1; transform: translateY(0); transition-delay: 240ms; }
+.stagger.in > *:nth-child(5)  { opacity: 1; transform: translateY(0); transition-delay: 320ms; }
+.stagger.in > *:nth-child(6)  { opacity: 1; transform: translateY(0); transition-delay: 400ms; }
+.stagger.in > *:nth-child(7)  { opacity: 1; transform: translateY(0); transition-delay: 480ms; }
+.stagger.in > *:nth-child(8)  { opacity: 1; transform: translateY(0); transition-delay: 560ms; }
+.stagger.in > *:nth-child(n+9){ opacity: 1; transform: translateY(0); transition-delay: 640ms; }
+/* retire stagger delays after entrance */
+.stagger.in > *:hover { transition-delay: 0ms !important; }
+
+/* ── HERO ───────────────────────────────────────────────── */
+#hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  padding-top: var(--nav-h);
+  overflow: hidden;
+}
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  background: url('assets/hero-water-conditioning.jpg') center center / cover no-repeat;
+  z-index: 0;
+}
+.hero-bg::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(to right, rgba(26,26,26,0.92) 0%, rgba(26,26,26,0.70) 55%, rgba(26,26,26,0.40) 100%),
+    linear-gradient(to top, rgba(26,26,26,0.85) 0%, transparent 50%);
+}
+.hero-inner {
+  position: relative;
+  z-index: 1;
+  max-width: 780px;
+  padding: clamp(4rem, 10vh, 8rem) 0;
+}
+.hero-inner h1 {
+  margin-bottom: 1.5rem;
+  text-shadow: 0 2px 8px rgba(0,0,0,0.5), 0 8px 40px rgba(0,0,0,0.4);
+}
+.hero-inner h1 em {
+  font-style: normal;
+  color: var(--brand-accent);
+  text-decoration: underline;
+  text-decoration-color: rgba(255,105,0,0.5);
+  text-underline-offset: 6px;
+}
+.hero-body {
+  color: rgba(228,228,228,0.88);
+  margin-bottom: 2.5rem;
+  font-size: clamp(1rem, 1.3vw, 1.1rem);
+  max-width: 62ch;
+}
+.hero-body p { max-width: 62ch; }
+.hero-body p + p { margin-top: 1.1rem; }
+.hero-tagline {
+  display: inline-block;
+  font-family: 'Courier New', monospace;
+  font-size: 0.8rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--brand-accent);
+  border: 1px solid rgba(255,105,0,0.35);
+  padding: 0.35rem 0.85rem;
+  border-radius: 4px;
+  margin-bottom: 1.5rem;
+  background: rgba(255,105,0,0.06);
+}
+.hero-ctas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-items: center;
+}
+.hero-scroll-cue {
+  position: absolute;
+  bottom: 2.5rem;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  opacity: 0.5;
+  animation: cue-bob 2.5s ease-in-out infinite;
+}
+.hero-scroll-cue span { font-family: 'Courier New', monospace; font-size: 0.65rem; letter-spacing: 0.12em; text-transform: uppercase; }
+.hero-scroll-cue svg { width: 20px; height: 20px; }
+@keyframes cue-bob { 0%,100% { transform: translateX(-50%) translateY(0); } 50% { transform: translateX(-50%) translateY(6px); } }
+
+@media (max-width: 600px) {
+  .hero-inner { max-width: 100%; }
+  .hero-bg::after {
+    background: linear-gradient(to bottom, rgba(26,26,26,0.80) 0%, rgba(26,26,26,0.60) 60%, rgba(26,26,26,0.90) 100%);
+  }
+}
+
+/* ── MARQUEE (INDUSTRIES SERVED) ────────────────────────── */
+#marquee-strip {
+  background: var(--panel);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  padding: 0;
+  overflow: hidden;
+  position: relative;
+  z-index: 1;
+}
+.marquee-track {
+  display: flex;
+  gap: 0;
+  width: max-content;
+  animation: marquee-scroll 40s linear infinite;
+}
+.marquee-item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.9rem 2.5rem;
+  white-space: nowrap;
+  font-family: 'Courier New', monospace;
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+  border-right: 1px solid var(--border);
+  transition: color 0.25s;
+}
+.marquee-item:hover { color: var(--brand-accent); }
+.marquee-dot {
+  width: 5px; height: 5px;
+  background: var(--brand-accent);
+  border-radius: 50%;
+  flex-shrink: 0;
+  opacity: 0.6;
+}
+@keyframes marquee-scroll {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .marquee-track { animation: none; }
+}
+
+/* ── PROBLEM SNAPSHOT ───────────────────────────────────── */
+#problem-snapshot {
+  padding: clamp(4rem, 9vh, 7rem) 0;
+  position: relative;
+  z-index: 1;
+}
+.problem-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(2.5rem, 5vw, 5rem);
+  align-items: center;
+}
+.problem-img-wrap {
+  position: relative;
+  border-radius: 10px;
+  overflow: hidden;
+  aspect-ratio: 4/3;
+}
+.problem-img-wrap img {
+  width: 100%; height: 100%;
+  object-fit: cover;
+  display: block;
+  filter: saturate(0.7) contrast(1.05);
+}
+.problem-img-wrap::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(255,105,0,0.12) 0%, transparent 60%);
+  z-index: 1;
+  pointer-events: none;
+}
+.problem-img-label {
+  position: absolute;
+  bottom: 1rem; left: 1rem;
+  font-family: 'Courier New', monospace;
+  font-size: 0.65rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: rgba(228,228,228,0.7);
+  background: rgba(26,26,26,0.75);
+  padding: 0.3rem 0.7rem;
+  border-radius: 4px;
+  z-index: 2;
+}
+.problem-content h2 { margin-bottom: 1.25rem; }
+.problem-content p + p { margin-top: 1rem; }
+.problem-content p { color: rgba(228,228,228,0.82); }
+.stat-row {
+  display: flex;
+  gap: 2rem;
+  margin-top: 2rem;
+  flex-wrap: wrap;
+}
+.stat-item { display: flex; flex-direction: column; gap: 0.25rem; }
+.stat-num {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--brand-accent);
+  line-height: 1;
+  font-family: 'Georgia', serif;
+}
+.stat-label {
+  font-family: 'Courier New', monospace;
+  font-size: 0.68rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+}
+@media (max-width: 800px) {
+  .problem-grid { grid-template-columns: 1fr; }
+  .problem-img-wrap { order: -1; }
+}
+
+/* ── SOLUTION INTRO ─────────────────────────────────────── */
+#solution-intro {
+  padding: clamp(4rem, 9vh, 7rem) 0;
+  position: relative;
+  z-index: 1;
+  background: var(--panel);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+.solution-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(2.5rem, 5vw, 5rem);
+  align-items: center;
+}
+.solution-img-wrap {
+  position: relative;
+  border-radius: 10px;
+  overflow: hidden;
+  aspect-ratio: 4/3;
+  order: 1;
+}
+.solution-img-wrap img {
+  width: 100%; height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.solution-img-wrap::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(26,26,26,0.5) 0%, transparent 60%);
+  pointer-events: none;
+}
+.solution-content { order: 0; }
+.solution-content h2 { margin-bottom: 1.25rem; }
+.solution-content p { color: rgba(228,228,228,0.82); }
+.solution-content p + p { margin-top: 1rem; }
+.how-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-top: 1.8rem;
+}
+.how-chip {
+  font-family: 'Courier New', monospace;
+  font-size: 0.7rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--brand-accent);
+  border: 1px solid rgba(255,105,0,0.3);
+  padding: 0.35rem 0.8rem;
+  border-radius: 4px;
+  background: rgba(255,105,0,0.06);
+}
+@media (max-width: 800px) {
+  .solution-grid { grid-template-columns: 1fr; }
+  .solution-img-wrap { order: -1; }
+  .solution-content { order: 0; }
+}
+
+/* ── DIFFERENTIATORS ────────────────────────────────────── */
+#key-differentiators {
+  padding: clamp(4rem, 9vh, 7rem) 0;
+  position: relative;
+  z-index: 1;
+}
+#key-differentiators .section-header {
+  text-align: center;
+  margin-bottom: clamp(2.5rem, 5vw, 4rem);
+}
+#key-differentiators .section-header h2 { max-width: 100%; }
+.diff-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+.diff-card {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 1.8rem;
+  position: relative;
+  overflow: hidden;
+  transition: border-color 0.3s var(--ease-out), transform 0.3s var(--ease-out), box-shadow 0.3s var(--ease-out);
+}
+.diff-card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0;
+  width: 3px;
+  height: 0;
+  background: var(--brand-accent);
+  transition: height 0.4s var(--ease-out);
+}
+.diff-card:hover {
+  border-color: rgba(255,105,0,0.4);
+  transform: translateY(-4px);
+  box-shadow: 0 12px 40px rgba(0,0,0,0.3), 0 0 0 1px rgba(255,105,0,0.1);
+}
+.diff-card:hover::before { height: 100%; }
+.diff-icon {
+  width: 40px; height: 40px;
+  background: var(--brand-accent-muted);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1.1rem;
+}
+.diff-icon svg { width: 20px; height: 20px; fill: var(--brand-accent); }
+.diff-card h3 {
+  font-size: 1rem;
+  margin-bottom: 0.65rem;
+  color: var(--text-primary);
+}
+.diff-card p {
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+  line-height: 1.65;
+  max-width: none;
+}
+
+/* ── INDUSTRIES ─────────────────────────────────────────── */
+#industries-served {
+  padding: clamp(4rem, 9vh, 7rem) 0;
+  position: relative;
+  z-index: 1;
+  background: var(--panel);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+.industries-header {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(2rem, 4vw, 4rem);
+  align-items: start;
+  margin-bottom: clamp(2.5rem, 5vw, 4rem);
+}
+.industries-header h2 { max-width: 100%; }
+.industries-header p { color: rgba(228,228,228,0.78); font-size: 0.975rem; }
+.industries-img-wrap {
+  position: relative;
+  border-radius: 10px;
+  overflow: hidden;
+  aspect-ratio: 16/7;
+  grid-column: 1 / -1;
+}
+.industries-img-wrap img {
+  width: 100%; height: 100%;
+  object-fit: cover;
+  display: block;
+  filter: saturate(0.8);
+}
+.industries-img-wrap::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, transparent 40%, rgba(44,44,44,0.85) 100%);
+  pointer-events: none;
+}
+.industries-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 1rem;
+}
+.industry-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.85rem;
+  padding: 1.1rem 1.2rem;
+  background: var(--canvas);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  transition: border-color 0.25s var(--ease-out), transform 0.25s var(--ease-out);
+}
+.industry-item:hover {
+  border-color: rgba(255,105,0,0.4);
+  transform: translateY(-2px);
+}
+.industry-bullet {
+  width: 6px; height: 6px;
+  background: var(--brand-accent);
+  border-radius: 50%;
+  flex-shrink: 0;
+  margin-top: 0.55rem;
+}
+.industry-item-text h4 {
+  font-size: 0.9rem;
+  font-weight: 700;
+  margin-bottom: 0.3rem;
+  color: var(--text-primary);
+}
+.industry-item-text p {
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+  line-height: 1.5;
+  max-width: none;
+}
+@media (max-width: 700px) {
+  .industries-header { grid-template-columns: 1fr; }
+}
+
+/* ── TRUST BAR ──────────────────────────────────────────── */
+#trust-bar {
+  padding: clamp(4rem, 9vh, 7rem) 0;
+  position: relative;
+  z-index: 1;
+}
+.trust-inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(2.5rem, 5vw, 5rem);
+  align-items: center;
+}
+.trust-img-wrap {
+  position: relative;
+  border-radius: 10px;
+  overflow: hidden;
+  aspect-ratio: 16/9;
+}
+.trust-img-wrap img {
+  width: 100%; height: 100%;
+  object-fit: cover;
+  display: block;
+  filter: saturate(0.7);
+}
+.trust-img-wrap::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(255,105,0,0.10) 0%, transparent 60%);
+  pointer-events: none;
+}
+.trust-content h2 { margin-bottom: 1.75rem; }
+.trust-items { display: flex; flex-direction: column; gap: 1.25rem; }
+.trust-item {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+  padding: 1.1rem 1.25rem;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  transition: border-color 0.25s var(--ease-out);
+}
+.trust-item:hover { border-color: rgba(255,105,0,0.4); }
+.trust-item-icon {
+  flex-shrink: 0;
+  width: 36px; height: 36px;
+  background: var(--brand-accent-muted);
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.trust-item-icon svg { width: 18px; height: 18px; fill: var(--brand-accent); }
+.trust-item-body h4 {
+  font-size: 0.95rem;
+  font-weight: 700;
+  margin-bottom: 0.3rem;
+  color: var(--text-primary);
+}
+.trust-item-body p {
+  font-size: 0.83rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+  max-width: none;
+}
+@media (max-width: 800px) {
+  .trust-inner { grid-template-columns: 1fr; }
+  .trust-img-wrap { order: -1; }
+}
+
+/* ── CTA BANNER ─────────────────────────────────────────── */
+#home-cta-banner {
+  padding: clamp(4.5rem, 10vh, 8rem) 0;
+  position: relative;
+  z-index: 1;
+  background: var(--panel);
+  border-top: 1px solid var(--border);
+}
+#home-cta-banner::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse 70% 80% at 50% 50%, rgba(255,105,0,0.07) 0%, transparent 70%);
+  pointer-events: none;
+}
+.cta-banner-inner {
+  position: relative;
+  text-align: center;
+  max-width: 780px;
+  margin: 0 auto;
+}
+.cta-banner-inner h2 { margin-bottom: 1.5rem; }
+.cta-banner-inner p {
+  color: rgba(228,228,228,0.80);
+  margin: 0 auto 1rem;
+  font-size: clamp(0.95rem, 1.2vw, 1.05rem);
+  max-width: 65ch;
+}
+.cta-banner-inner p + p { margin-top: 0.75rem; }
+.cta-banner-btns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: center;
+  margin-top: 2.25rem;
+}
+
+/* ── CONTACT SECTION ────────────────────────────────────── */
+#contact {
+  padding: clamp(4rem, 9vh, 7rem) 0;
+  position: relative;
+  z-index: 1;
+  border-top: 1px solid var(--border);
+}
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr;
+  gap: clamp(2.5rem, 5vw, 5rem);
+  align-items: start;
+}
+.contact-info h2 { margin-bottom: 1rem; }
+.contact-info p {
+  color: rgba(228,228,228,0.78);
+  font-size: 0.975rem;
+  margin-bottom: 2rem;
+}
+.contact-details { display: flex; flex-direction: column; gap: 1rem; }
+.contact-detail {
+  display: flex;
+  gap: 0.85rem;
+  align-items: flex-start;
+}
+.contact-detail-icon {
+  width: 36px; height: 36px;
+  background: var(--brand-accent-muted);
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+.contact-detail-icon svg { width: 16px; height: 16px; fill: var(--brand-accent); }
+.contact-detail-body { display: flex; flex-direction: column; gap: 0.1rem; }
+.contact-detail-label { font-family: 'Courier New', monospace; font-size: 0.65rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-secondary); }
+.contact-detail-value { font-size: 0.9rem; color: var(--text-primary); }
+.contact-detail-value a { color: var(--brand-accent); text-decoration: none; }
+.contact-detail-value a:hover { text-decoration: underline; }
+.contact-social { margin-top: 1.5rem; display: flex; flex-direction: column; gap: 0.5rem; }
+.contact-social-label { font-family: 'Courier New', monospace; font-size: 0.65rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-secondary); margin-bottom: 0.25rem; }
+.contact-social a { color: var(--brand-accent); font-size: 0.85rem; text-decoration: none; display: flex; align-items: center; gap: 0.4rem; }
+.contact-social a:hover { text-decoration: underline; }
+
+/* FORM */
+.contact-form-wrap {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: clamp(1.8rem, 3vw, 2.5rem);
+}
+.contact-form-wrap h3 {
+  font-size: 1.2rem;
+  margin-bottom: 1.5rem;
+  color: var(--text-primary);
+}
+#contact-form { display: flex; flex-direction: column; gap: 1rem; }
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+.form-field { display: flex; flex-direction: column; gap: 0.4rem; }
+.form-field label {
+  font-family: 'Courier New', monospace;
+  font-size: 0.68rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+}
+.form-field input,
+.form-field textarea {
+  background: var(--canvas);
+  border: 1px solid rgba(228,228,228,0.15);
+  border-radius: 6px;
+  padding: 0.75rem 1rem;
+  color: var(--text-primary);
+  font-family: 'Georgia', serif;
+  font-size: 0.95rem;
+  transition: border-color 0.25s var(--ease-out), box-shadow 0.25s var(--ease-out);
+  width: 100%;
+}
+.form-field input:focus,
+.form-field textarea:focus {
+  outline: none;
+  border-color: var(--brand-accent);
+  box-shadow: 0 0 0 3px rgba(255,105,0,0.15);
+}
+.form-field textarea { resize: vertical; min-height: 120px; }
+.form-submit {
+  margin-top: 0.5rem;
+  width: 100%;
+  padding: 0.9rem 2rem;
+  background: var(--brand-accent);
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  font-size: 0.95rem;
+  font-family: 'Georgia', serif;
+  letter-spacing: 0.02em;
+  cursor: pointer;
+  transition: background 0.25s var(--ease-out), transform 0.2s var(--ease-out);
+  min-height: 44px;
+}
+.form-submit:hover { background: var(--brand-accent-hover); transform: translateY(-1px); }
+.form-submit:disabled { opacity: 0.6; cursor: not-allowed; transform: none; }
+.form-msg {
+  padding: 0.8rem 1rem;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  display: none;
+}
+.form-msg.success { background: rgba(60,180,60,0.12); border: 1px solid rgba(60,180,60,0.3); color: #7edb7e; display: block; }
+.form-msg.error   { background: rgba(255,60,60,0.10); border: 1px solid rgba(255,60,60,0.25); color: #f07070; display: block; }
+
+@media (max-width: 800px) {
+  .contact-grid { grid-template-columns: 1fr; }
+  .form-row { grid-template-columns: 1fr; }
+}
+
+/* ── FOOTER ─────────────────────────────────────────────── */
+#site-footer {
+  background: var(--canvas);
+  border-top: 1px solid var(--border);
+  padding: clamp(2.5rem, 5vh, 4rem) 0 1.5rem;
+  position: relative;
+  z-index: 1;
+}
+.footer-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: clamp(2rem, 4vw, 4rem);
+  margin-bottom: 2.5rem;
+}
+.footer-brand-logo-wrap {
+  height: 36px;
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+}
+.footer-brand-logo-wrap img {
+  height: 36px;
+  width: auto;
+  object-fit: contain;
+}
+.footer-brand p { font-size: 0.875rem; color: var(--text-secondary); max-width: 40ch; line-height: 1.65; }
+.footer-col h4 {
+  font-family: 'Courier New', monospace;
+  font-size: 0.68rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--brand-accent);
+  margin-bottom: 1rem;
+}
+.footer-col ul { list-style: none; display: flex; flex-direction: column; gap: 0.6rem; }
+.footer-col ul li a { font-size: 0.875rem; color: var(--text-secondary); text-decoration: none; transition: color 0.2s; }
+.footer-col ul li a:hover { color: var(--text-primary); }
+.footer-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid rgba(255,255,255,0.06);
+}
+.footer-bottom p { font-size: 0.8rem; color: var(--text-secondary); max-width: none; }
+.footer-legal {
+  display: flex;
+  gap: 1.5rem;
+}
+.footer-legal a { font-size: 0.78rem; color: var(--text-secondary); text-decoration: none; transition: color 0.2s; }
+.footer-legal a:hover { color: var(--text-primary); }
+@media (max-width: 700px) {
+  .footer-grid { grid-template-columns: 1fr; }
+  .footer-bottom { flex-direction: column; align-items: flex-start; }
+}
+
+/* ── REDUCED MOTION ─────────────────────────────────────── */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+    transition-delay: 0ms !important;
+  }
+  .reveal, .reveal-left, .reveal-right, .section-kicker,
+  .stagger > * {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+  .diff-card:hover, .industry-item:hover, .trust-item:hover { transform: none; }
+}
+
+/* ── FOCUS VISIBLE ──────────────────────────────────────── */
+:focus-visible {
+  outline: 2px solid var(--brand-accent);
+  outline-offset: 3px;
+  border-radius: 3px;
+}
+</style>
+</head>
+<body>
+
+<a href="#main" class="skip-link">Skip to main content</a>
+
+<!-- ═══════════ NAVIGATION ═══════════ -->
+<nav id="nav" aria-label="Main navigation">
+  <a href="/" class="nav-logo-wrap" aria-label="PV WCS — Home">
+    <img src="https://www.proconventurespl.com/wp-content/uploads/2025/09/7939682.png" alt="Procon Ventures — PV WCS">
+  </a>
+  <ul class="nav-links" role="list">
+    <li><a href="/how-it-works">How It Works</a></li>
+    <li><a href="/applications">Applications</a></li>
+    <li><a href="/why-pv-wcs">Why PV WCS</a></li>
+    <li><a href="/partners">Partners</a></li>
+    <li><a href="/resources">Resources</a></li>
+    <li><a href="/insights">Insights</a></li>
+  </ul>
+  <a href="#contact" class="nav-cta btn-primary">Request Consultation</a>
+  <button class="nav-hamburger" aria-label="Open menu" aria-expanded="false" id="hamburger">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<div class="nav-mobile" id="nav-mobile" aria-label="Mobile navigation">
+  <a href="/" style="color:var(--brand-accent)">Home</a>
+  <a href="/how-it-works">How It Works</a>
+  <a href="/applications">Applications</a>
+  <a href="/why-pv-wcs">Why PV WCS</a>
+  <a href="/partners">Partners</a>
+  <a href="/resources">Resources</a>
+  <a href="/insights">Insights</a>
+  <a href="#contact" class="nav-mobile-cta">Request a Technical Consultation</a>
+</div>
+
+<!-- ═══════════ MAIN ═══════════ -->
+<main id="main" tabindex="-1">
+
+  <!-- HERO -->
+  <section id="hero" aria-labelledby="hero-heading">
+    <div class="hero-bg" aria-hidden="true"></div>
+    <div class="container">
+      <div class="hero-inner">
+        <div class="hero-tagline reveal" style="transition-delay:0ms">PV WCS by Procon Ventures</div>
+        <h1 id="hero-heading" class="reveal" style="transition-delay:80ms">
+          Don't Fight Hard Water. <em>Change Its Behaviour.</em>
+        </h1>
+        <div class="hero-body reveal" style="transition-delay:160ms">
+          <p>Hard-water scale costs industrial and commercial operations in energy loss, maintenance shutdowns, and shortened equipment life — often without visible warning until the damage is done.</p>
+          <p>PV WCS is a physical water conditioning system that takes a fundamentally different approach. Instead of adding chemicals or stripping minerals with salt, PV WCS changes the behaviour of dissolved minerals so they form microscopic, non-adherent crystals that stay suspended in the water rather than bonding to pipe walls, heat-exchanger surfaces, or cooling-tower components.</p>
+          <p>No chemicals. No salt. No recurring consumables. The same water. Better behaviour.</p>
+        </div>
+        <div class="hero-ctas reveal" style="transition-delay:240ms">
+          <a href="#contact" class="btn-primary">Request a Technical Consultation</a>
+          <a href="/resources" class="btn-secondary">Download Brochure</a>
+          <a href="/how-it-works" class="btn-secondary">See a Product Demo</a>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-cue" aria-hidden="true">
+      <span>Scroll</span>
+      <svg viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div id="marquee-strip" aria-hidden="true">
+    <div class="marquee-track" id="marquee-track">
+      <div class="marquee-item"><span class="marquee-dot"></span>Cooling Towers</div>
+      <div class="marquee-item"><span class="marquee-dot"></span>Boilers &amp; Heat Exchangers</div>
+      <div class="marquee-item"><span class="marquee-dot"></span>HVAC Systems</div>
+      <div class="marquee-item"><span class="marquee-dot"></span>Hotels &amp; Hospitality</div>
+      <div class="marquee-item"><span class="marquee-dot"></span>Healthcare Facilities</div>
+      <div class="marquee-item"><span class="marquee-dot"></span>Food Processing</div>
+      <div class="marquee-item"><span class="marquee-dot"></span>Textile Plants</div>
+      <div class="marquee-item"><span class="marquee-dot"></span>Power Plants</div>
+      <div class="marquee-item"><span class="marquee-dot"></span>Manufacturing</div>
+      <div class="marquee-item"><span class="marquee-dot"></span>Chemical Industry</div>
+      <div class="marquee-item"><span class="marquee-dot"></span>Educational Institutions</div>
+      <div class="marquee-item"><span class="marquee-dot"></span>Engineering Consultants</div>
+      <!-- duplicate for seamless loop -->
+      <div class="marquee-item"><span class="marquee-dot"></span>Cooling Towers</div>
+      <div class="marquee-item"><span class="marquee-dot"></span>Boilers &amp; Heat Exchangers</div>
+      <div class="marquee-item"><span class="marquee-dot"></span>HVAC Systems</div>
+      <div class="marquee-item"><span class="marquee-dot"></span>Hotels &amp; Hospitality</div>
+      <div class="marquee-item"><span class="marquee-dot"></span>Healthcare Facilities</div>
+      <div class="marquee-item"><span class="marquee-dot"></span>Food Processing</div>
+      <div class="marquee-item"><span class="marquee-dot"></span>Textile Plants</div>
+      <div class="marquee-item"><span class="marquee-dot"></span>Power Plants</div>
+      <div class="marquee-item"><span class="marquee-dot"></span>Manufacturing</div>
+      <div class="marquee-item"><span class="marquee-dot"></span>Chemical Industry</div>
+      <div class="marquee-item"><span class="marquee-dot"></span>Educational Institutions</div>
+      <div class="marquee-item"><span class="marquee-dot"></span>Engineering Consultants</div>
+    </div>
+  </div>
+
+  <!-- PROBLEM SNAPSHOT -->
+  <section id="problem-snapshot" aria-labelledby="problem-heading">
+    <div class="container">
+      <div class="problem-grid">
+        <div class="problem-img-wrap reveal-left">
+          <img src="assets/scale-buildup-pipes.jpg" alt="Industrial pipe cross-section showing severe hard-water scale buildup on interior walls" loading="lazy">
+          <span class="problem-img-label">Scale deposition — heat exchanger interior</span>
+        </div>
+        <div class="problem-content reveal-right">
+          <span class="section-kicker">The Problem</span>
+          <h2 id="problem-heading">Scale Is a Silent Efficiency Problem</h2>
+          <p>For operators of cooling towers, boilers, heat exchangers, HVAC systems, and water-dependent industrial equipment, hard-water scale is rarely dramatic — until it is. It builds gradually on internal surfaces, acting as an insulating layer that forces heat-transfer equipment to work harder to achieve the same output. Energy consumption climbs. Cleaning intervals shorten. Unplanned maintenance shutdowns interrupt production schedules and delay deliveries.</p>
+          <p>Over time, the mechanical stress of scale deposits — combined with the localised overheating and corrosion they promote — shortens equipment service life. Facilities relying on chemical dosing or salt-based softening to manage this problem face a separate set of costs: routine chemical procurement, safe handling and storage, chemical waste management, and the operational overhead of maintaining those treatment programmes.</p>
+          <p>For facility managers, engineering consultants, HVAC solution providers, and industrial operators across manufacturing, food processing, hospitality, healthcare, power generation, and commercial property, the question is not whether scale is a problem. It is whether the current approach to managing it is the most effective one available.</p>
+          <div class="stat-row stagger" aria-label="Key statistics">
+            <div class="stat-item">
+              <span class="stat-num">3mm</span>
+              <span class="stat-label">scale adds ~25% energy loss</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-num">0</span>
+              <span class="stat-label">chemicals required with PV WCS</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-num">5yr</span>
+              <span class="stat-label">product warranty</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOLUTION INTRO -->
+  <section id="solution-intro" aria-labelledby="solution-heading">
+    <div class="container">
+      <div class="solution-grid">
+        <div class="solution-content reveal-left">
+          <span class="section-kicker">The Solution</span>
+          <h2 id="solution-heading">A Physical Approach to Water Conditioning</h2>
+          <p>PV WCS operates on a principle that most conventional water treatment does not: rather than removing hardness minerals or neutralising them chemically, it changes the physical state in which those minerals exist inside the water.</p>
+          <p>When water passes through a PV WCS unit, the dissolved minerals that would ordinarily crystallise as hard, adherent scale on equipment surfaces are instead induced to form microscopic non-adherent crystals. These crystals remain suspended in the water flow and pass through the system without depositing on internal surfaces. The mineral content of the water is unchanged. What changes is how those minerals behave when conditions would otherwise cause scale to form.</p>
+          <p>The result is a conditioning approach with no chemical dosing cycle, no salt regeneration, and no ongoing consumables requirement. PV WCS can be assessed for integration into existing pipeline and system configurations — each application is evaluated on its specific operating conditions, water chemistry, and system design to confirm suitability and expected performance.</p>
+          <p>A technical consultation is where that assessment begins: it is a structured review of your system, not a generic sales call. Application assessments go further, producing a site-specific recommendation. Product demonstrations and full technical documentation are available to support evaluation at any stage.</p>
+          <div class="how-chips">
+            <span class="how-chip">No chemical dosing</span>
+            <span class="how-chip">No salt regeneration</span>
+            <span class="how-chip">No consumables</span>
+            <span class="how-chip">Minerals retained</span>
+            <span class="how-chip">Inline installation</span>
+          </div>
+        </div>
+        <div class="solution-img-wrap reveal-right">
+          <img src="assets/pv-wcs-unit-installation.jpg" alt="PV WCS physical water conditioning unit installed on industrial piping" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- KEY DIFFERENTIATORS -->
+  <section id="key-differentiators" aria-labelledby="diff-heading">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-kicker">What Makes PV WCS Different</span>
+        <h2 id="diff-heading">Eight reasons operators choose a physical conditioning approach</h2>
+      </div>
+      <div class="diff-grid stagger">
+
+        <article class="diff-card">
+          <div class="diff-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C8 2 4 6 4 11c0 4.5 3.5 8.5 8 9.9 4.5-1.4 8-5.4 8-9.9 0-5-4-9-8-9zm0 16.5c-3.3-1.2-6-4.3-6-7.5 0-3.3 2.7-7 6-7s6 3.7 6 7c0 3.2-2.7 6.3-6 7.5z"/><path d="M9 11l2 2 4-4" fill="none" stroke="#ff6900" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Chemical-Free Conditioning</h3>
+          <p>PV WCS requires no chemical dosing at any stage of operation. There is no chemical feed system to maintain, no dosing schedule to manage, and no chemical inventory to procure or store — eliminating a category of operational cost and compliance overhead entirely.</p>
+        </article>
+
+        <article class="diff-card">
+          <div class="diff-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2a10 10 0 100 20A10 10 0 0012 2zm0 2c1.7 0 3.4.5 4.8 1.4L5.4 16.8A8 8 0 0112 4zm0 16c-1.7 0-3.4-.5-4.8-1.4l11.4-11.4A8 8 0 0112 20z"/></svg>
+          </div>
+          <h3>Salt-Free — Minerals Stay In</h3>
+          <p>Conventional water softeners exchange hardness minerals for sodium, consuming salt and producing a brine discharge stream. PV WCS does neither. It does not remove hardness minerals; it changes their physical behaviour. The water retains its mineral content in a form that does not adhere to surfaces.</p>
+        </article>
+
+        <article class="diff-card">
+          <div class="diff-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M20 7H4a2 2 0 00-2 2v6a2 2 0 002 2h16a2 2 0 002-2V9a2 2 0 00-2-2zm-8 7a2 2 0 110-4 2 2 0 010 4z"/></svg>
+          </div>
+          <h3>Minimal to No Recurring Consumables</h3>
+          <p>Once installed and commissioned, PV WCS does not require chemical refills, salt top-ups, or filter media replacement as a routine operational input. The absence of consumables reduces both the direct cost of treatment materials and the procurement and logistics overhead associated with them.</p>
+        </article>
+
+        <article class="diff-card">
+          <div class="diff-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3-3a1 1 0 000-1.4l-1.6-1.6a1 1 0 00-1.4 0l-3 3zM3 17.25V21h3.75l11.06-11.06-3.75-3.75L3 17.25z"/></svg>
+          </div>
+          <h3>Minimal Maintenance Requirement</h3>
+          <p>Without a dosing system, regeneration cycle, or consumable-dependent process to sustain, the ongoing maintenance demand of PV WCS is significantly lower than chemical or salt-based treatment alternatives — reducing the burden on operations and maintenance teams.</p>
+        </article>
+
+        <article class="diff-card">
+          <div class="diff-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 1L3 5v6c0 5.5 3.8 10.7 9 12 5.2-1.3 9-6.5 9-12V5l-9-4zm0 10h7c-.5 4-3.2 7.5-7 8.9V12H5V6.3l7-3.1V11z"/></svg>
+          </div>
+          <h3>Eliminates Chemical Handling Risk</h3>
+          <p>Chemical-based water treatment requires safe handling, storage, and disposal of treatment compounds. PV WCS removes that requirement from the operation, which has direct implications for site safety protocols, staff training obligations, and waste management procedures.</p>
+        </article>
+
+        <article class="diff-card">
+          <div class="diff-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M17 8C8 10 5.9 16.2 3.6 20.4L5 21l1-2c.5.3 1 .5 1.5.5C9 19.5 9 17 11 17c2 0 2 2 4 2s2-2 4-2c.5 0 .9.1 1.3.3L21 15c-1-3-2-6-4-7zM7.5 13C6 13 5 12 5 10.5S6 8 7.5 8 10 9 10 10.5 9 13 7.5 13z"/></svg>
+          </div>
+          <h3>Supports Cleaner Operations</h3>
+          <p>By eliminating chemical dosing and salt discharge from the water treatment process, PV WCS removes two sources of treatment-related chemical input from the water system. For facilities working to reduce their chemical footprint or simplify their environmental compliance obligations, that is a concrete operational change — not an aspiration.</p>
+        </article>
+
+        <article class="diff-card">
+          <div class="diff-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+          </div>
+          <h3>Integration Into Existing Systems</h3>
+          <p>PV WCS is assessed for compatibility with existing pipeline and system configurations on an application-specific basis. Integration potential is confirmed through a technical assessment rather than assumed — ensuring the recommendation fits the actual system rather than a generic installation scenario.</p>
+        </article>
+
+        <article class="diff-card">
+          <div class="diff-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2zm-1 14H9V8h2v8zm4 0h-2V8h2v8z"/></svg>
+          </div>
+          <h3>5-Year Product Warranty</h3>
+          <p>PV WCS carries a 5-year product warranty, providing a defined assurance period for the equipment. Warranty terms apply subject to installation and operating conditions assessed at the time of application review.</p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- INDUSTRIES SERVED -->
+  <section id="industries-served" aria-labelledby="industries-heading">
+    <div class="container">
+      <div class="industries-header reveal">
+        <div>
+          <span class="section-kicker">Industries &amp; Applications</span>
+          <h2 id="industries-heading">Where hard-water scale affects your operation</h2>
+        </div>
+        <p>Hard-water scale affects any operation where water contacts heated surfaces, circulates through closed loops, or passes repeatedly through industrial equipment. PV WCS is assessed for application across a wide range of industrial, commercial, and institutional contexts.</p>
+      </div>
+      <div class="industries-img-wrap reveal">
+        <img src="assets/cooling-tower-industrial.jpg" alt="Industrial cooling tower with steam rising at dusk" loading="lazy">
+      </div>
+      <div class="industries-grid stagger" style="margin-top:1.5rem">
+        <div class="industry-item">
+          <span class="industry-bullet" aria-hidden="true"></span>
+          <div class="industry-item-text">
+            <h4>Cooling Towers</h4>
+            <p>Scale on fill media, spray nozzles, and heat-exchange surfaces reduces cooling efficiency and increases blowdown frequency.</p>
+          </div>
+        </div>
+        <div class="industry-item">
+          <span class="industry-bullet" aria-hidden="true"></span>
+          <div class="industry-item-text">
+            <h4>Boilers and Heat Exchangers</h4>
+            <p>Scale deposition on heat-transfer surfaces is a direct cause of energy inefficiency, overheating risk, and premature equipment failure.</p>
+          </div>
+        </div>
+        <div class="industry-item">
+          <span class="industry-bullet" aria-hidden="true"></span>
+          <div class="industry-item-text">
+            <h4>HVAC Systems</h4>
+            <p>Chiller coils, condenser water circuits, and fan-coil units in commercial and industrial HVAC installations are all susceptible to scale-related performance loss.</p>
+          </div>
+        </div>
+        <div class="industry-item">
+          <span class="industry-bullet" aria-hidden="true"></span>
+          <div class="industry-item-text">
+            <h4>Hotels and Hospitality</h4>
+            <p>High water consumption across laundry, kitchens, and guest services makes scale management a persistent operational and maintenance concern.</p>
+          </div>
+        </div>
+        <div class="industry-item">
+          <span class="industry-bullet" aria-hidden="true"></span>
+          <div class="industry-item-text">
+            <h4>Hospitals and Healthcare Facilities</h4>
+            <p>Water system reliability and hygiene standards in healthcare environments place specific demands on conditioning approaches.</p>
+          </div>
+        </div>
+        <div class="industry-item">
+          <span class="industry-bullet" aria-hidden="true"></span>
+          <div class="industry-item-text">
+            <h4>Food Processing Facilities</h4>
+            <p>Process water quality and equipment cleanliness are critical in food production, where chemical treatment introduces its own compliance considerations.</p>
+          </div>
+        </div>
+        <div class="industry-item">
+          <span class="industry-bullet" aria-hidden="true"></span>
+          <div class="industry-item-text">
+            <h4>Textile Plants</h4>
+            <p>Hard water in textile processing affects dyeing consistency, equipment condition, and process water quality.</p>
+          </div>
+        </div>
+        <div class="industry-item">
+          <span class="industry-bullet" aria-hidden="true"></span>
+          <div class="industry-item-text">
+            <h4>Power Plants</h4>
+            <p>Scale in cooling circuits and condensers in power generation has direct consequences for thermal efficiency and output.</p>
+          </div>
+        </div>
+        <div class="industry-item">
+          <span class="industry-bullet" aria-hidden="true"></span>
+          <div class="industry-item-text">
+            <h4>Manufacturing, Steel and Automotive</h4>
+            <p>Process cooling systems, hydraulic circuits, and wash stations across manufacturing operations are common sites of scale accumulation.</p>
+          </div>
+        </div>
+        <div class="industry-item">
+          <span class="industry-bullet" aria-hidden="true"></span>
+          <div class="industry-item-text">
+            <h4>Chemical Industry</h4>
+            <p>Process water systems in chemical operations require reliable conditioning approaches that do not introduce additional chemical variables.</p>
+          </div>
+        </div>
+        <div class="industry-item">
+          <span class="industry-bullet" aria-hidden="true"></span>
+          <div class="industry-item-text">
+            <h4>Educational Institutions</h4>
+            <p>Large campuses with centralised HVAC, catering, and domestic hot-water systems face scale management across multiple building services.</p>
+          </div>
+        </div>
+        <div class="industry-item">
+          <span class="industry-bullet" aria-hidden="true"></span>
+          <div class="industry-item-text">
+            <h4>Engineering Consultants and System Integrators</h4>
+            <p>Consultants specifying water conditioning for new or refurbished installations can assess PV WCS as a chemical-free alternative for applicable projects.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUST BAR -->
+  <section id="trust-bar" aria-labelledby="trust-heading">
+    <div class="container">
+      <div class="trust-inner">
+        <div class="trust-img-wrap reveal-left">
+          <img src="assets/technical-consultation.jpg" alt="Engineers reviewing technical documentation for water system assessment" loading="lazy">
+        </div>
+        <div class="trust-content reveal-right">
+          <span class="section-kicker">Why Operators Choose PV WCS</span>
+          <h2 id="trust-heading">Four commitments behind every installation</h2>
+          <div class="trust-items stagger">
+
+            <div class="trust-item">
+              <div class="trust-item-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 1L3 5v6c0 5.5 3.8 10.7 9 12 5.2-1.3 9-6.5 9-12V5l-9-4zm-1 14l-4-4 1.4-1.4L11 12.2l5.6-5.6L18 8l-7 7z"/></svg>
+              </div>
+              <div class="trust-item-body">
+                <h4>5-Year Product Warranty</h4>
+                <p>A 5-year product warranty is included with PV WCS, providing a defined equipment assurance period backed by Procon Ventures.</p>
+              </div>
+            </div>
+
+            <div class="trust-item">
+              <div class="trust-item-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z"/></svg>
+              </div>
+              <div class="trust-item-body">
+                <h4>Industrial Application References</h4>
+                <p>Industrial application references are available for consultation through Procon Ventures. References are shared on an approved basis as part of the technical evaluation process — contact us to request details relevant to your industry or application type.</p>
+              </div>
+            </div>
+
+            <div class="trust-item">
+              <div class="trust-item-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm-8 12H8v-2h4v2zm4-4H8V8h8v2z"/></svg>
+              </div>
+              <div class="trust-item-body">
+                <h4>Expert Technical Support</h4>
+                <p>PV WCS is supported by a technical team available to assist with application assessment, installation guidance, and operational queries. Support is part of the product relationship, not a separate service tier.</p>
+              </div>
+            </div>
+
+            <div class="trust-item">
+              <div class="trust-item-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M19.5 6.5L18 5l-7.5 7.5-3-3-1.5 1.5 4.5 4.5 9-9zM12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2zm0 18c-4.4 0-8-3.6-8-8s3.6-8 8-8 8 3.6 8 8-3.6 8-8 8z"/></svg>
+              </div>
+              <div class="trust-item-body">
+                <h4>Application-Specific Assessment</h4>
+                <p>No two water systems are identical. PV WCS suitability is confirmed through a structured assessment of your system's operating conditions, water chemistry, and configuration — so any recommendation is grounded in the specifics of your application.</p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BANNER -->
+  <section id="home-cta-banner" aria-labelledby="cta-heading">
+    <div class="container">
+      <div class="cta-banner-inner reveal">
+        <span class="section-kicker">Take the Next Step</span>
+        <h2 id="cta-heading">Find Out If PV WCS Is Right for Your System</h2>
+        <p>A technical consultation with the PV WCS team is a structured review of your water system, operating conditions, and current treatment approach — not a generic product pitch. It is the starting point for an honest, application-specific assessment of whether physical water conditioning is an appropriate fit for your facility.</p>
+        <p>If you are evaluating options before specifying a project, a product demonstration or full technical documentation pack is also available on request. Water treatment companies, HVAC solution providers, industrial equipment dealers, and system integrators interested in carrying or recommending PV WCS are welcome to enquire about dealer and distributor partnership arrangements.</p>
+        <div class="cta-banner-btns">
+          <a href="#contact" class="btn-primary">Request a Technical Consultation</a>
+          <a href="/resources" class="btn-secondary">Download Technical Documentation</a>
+          <a href="/partners" class="btn-secondary">Dealer &amp; Distributor Enquiry</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT / FORM -->
+  <section id="contact" aria-labelledby="contact-heading">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info reveal-left">
+          <span class="section-kicker">Get in Touch</span>
+          <h2 id="contact-heading">Request a Technical Consultation</h2>
+          <p>A structured review of your system, your operating conditions, and your current treatment approach. Fill in the form and a member of the PV WCS technical team will be in contact to arrange a time.</p>
+          <div class="contact-details">
+            <div class="contact-detail">
+              <div class="contact-detail-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+              </div>
+              <div class="contact-detail-body">
+                <span class="contact-detail-label">Email</span>
+                <span class="contact-detail-value"><a href="mailto:proconventures@gmail.com">proconventures@gmail.com</a></span>
+              </div>
+            </div>
+            <div class="contact-detail">
+              <div class="contact-detail-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg>
+              </div>
+              <div class="contact-detail-body">
+                <span class="contact-detail-label">Phone</span>
+                <span class="contact-detail-value"><a href="tel:+919893202509">+91 9893202509</a></span>
+              </div>
+            </div>
+            <div class="contact-detail">
+              <div class="contact-detail-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+              </div>
+              <div class="contact-detail-body">
+                <span class="contact-detail-label">Address</span>
+                <span class="contact-detail-value">1916, Scheme No. 114, Part 1, Niranjanpur Road, Indore, Madhya Pradesh, 452001, India</span>
+              </div>
+            </div>
+          </div>
+          <div class="contact-social">
+            <span class="contact-social-label">Follow &amp; Learn</span>
+            <a href="https://www.youtube.com/@proconventures" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" width="16" height="16" xmlns="http://www.w3.org/2000/svg" fill="currentColor"><path d="M23.5 6.2a3 3 0 00-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 00.5 6.2C0 8.1 0 12 0 12s0 3.9.5 5.8a3 3 0 002.1 2.1C4.5 20.4 12 20.4 12 20.4s7.5 0 9.4-.5a3 3 0 002.1-2.1C24 15.9 24 12 24 12s0-3.9-.5-5.8zM9.7 15.5V8.5l6.3 3.5-6.3 3.5z"/></svg>
+              Procon Ventures on YouTube
+            </a>
+            <a href="https://www.proconventurespl.com" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" width="16" height="16" xmlns="http://www.w3.org/2000/svg" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/></svg>
+              proconventurespl.com
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-form-wrap reveal-right">
+          <h3>Send us a message</h3>
+          <form id="contact-form" novalidate aria-label="Technical consultation request form">
+            <div class="form-row">
+              <div class="form-field">
+                <label for="f-name">Name</label>
+                <input type="text" id="f-name" name="name" placeholder="Your name" autocomplete="name" required>
+              </div>
+              <div class="form-field">
+                <label for="f-email">Email</label>
+                <input type="email" id="f-email" name="email" placeholder="you@company.com" autocomplete="email" required>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-field">
+                <label for="f-phone">Phone</label>
+                <input type="tel" id="f-phone" name="phone" placeholder="+91 00000 00000" autocomplete="tel">
+              </div>
+              <div class="form-field">
+                <label for="f-company">Company</label>
+                <input type="text" id="f-company" name="company" placeholder="Your organisation" autocomplete="organization">
+              </div>
+            </div>
+            <div class="form-field">
+              <label for="f-message">Message</label>
+              <textarea id="f-message" name="message" placeholder="Briefly describe your water system, application, and any treatment currently in use." required></textarea>
+            </div>
+            <div class="form-msg" id="form-msg" role="alert" aria-live="polite"></div>
+            <button type="submit" class="form-submit" id="form-submit">Request a Technical Consultation</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ═══════════ FOOTER ═══════════ -->
+<footer id="site-footer" aria-label="Site footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-brand-logo-wrap">
+          <img src="https://www.proconventurespl.com/wp-content/uploads/2025/09/7939682.png" alt="Procon Ventures — PV WCS" loading="lazy">
+        </div>
+        <p>PV WCS is a chemical-free, salt-free physical water conditioning system by Procon Ventures — changing how dissolved minerals behave, without chemicals or salt.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Product</h4>
+        <ul>
+          <li><a href="/how-it-works">How It Works</a></li>
+          <li><a href="/applications">Applications</a></li>
+          <li><a href="/why-pv-wcs">Why PV WCS</a></li>
+          <li><a href="/resources">Technical Documentation</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="/partners">Partners</a></li>
+          <li><a href="/insights">Insights</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="mailto:proconventures@gmail.com">proconventures@gmail.com</a></li>
+          <li><a href="tel:+919893202509">+91 9893202509</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 Procon Ventures. PV WCS physical water conditioning system. All rights reserved.</p>
+      <nav class="footer-legal" aria-label="Legal links">
+        <a href="/resources">Privacy</a>
+        <a href="/resources">Terms</a>
+      </nav>
+    </div>
+  </div>
+</footer>
+
+<script>
+/* ── CONSTANTS ─────────────────────────────────────────── */
+const PROJECT_ID = "procon-ventures";
+
+/* ── NAV ───────────────────────────────────────────────── */
+(function(){
+  const nav = document.getElementById('nav');
+  const burger = document.getElementById('hamburger');
+  const mobileNav = document.getElementById('nav-mobile');
+
+  // scrolled state
+  const onScroll = () => {
+    nav.classList.toggle('scrolled', window.scrollY > 40);
+  };
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  // hamburger
+  burger.addEventListener('click', () => {
+    const open = mobileNav.classList.toggle('open');
+    burger.classList.toggle('open', open);
+    burger.setAttribute('aria-expanded', open);
+  });
+
+  // close mobile nav on mobile link click
+  mobileNav.querySelectorAll('a').forEach(a => {
+    a.addEventListener('click', () => {
+      mobileNav.classList.remove('open');
+      burger.classList.remove('open');
+      burger.setAttribute('aria-expanded', false);
+    });
+  });
+})();
+
+/* ── INTERSECTION OBSERVER (entrances) ─────────────────── */
+(function(){
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.classList.add('in');
+        io.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+
+  document.querySelectorAll(
+    '.reveal, .reveal-left, .reveal-right, .section-kicker, .stagger'
+  ).forEach(el => io.observe(el));
+})();
+
+/* ── PAUSE ANIMATIONS WHEN HIDDEN ──────────────────────── */
+(function(){
+  const toggle = () => {
+    document.body.classList.toggle('paused', document.hidden);
+  };
+  document.addEventListener('visibilitychange', toggle);
+  const style = document.createElement('style');
+  style.textContent = 'body.paused *, body.paused *::before, body.paused *::after { animation-play-state: paused !important; }';
+  document.head.appendChild(style);
+})();
+
+/* ── CONTACT FORM ──────────────────────────────────────── */
+(function(){
+  const form    = document.getElementById('contact-form');
+  const submit  = document.getElementById('form-submit');
+  const msg     = document.getElementById('form-msg');
+
+  if (!form) return;
+
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    msg.className = 'form-msg';
+    msg.textContent = '';
+
+    const name    = document.getElementById('f-name').value.trim();
+    const email   = document.getElementById('f-email').value.trim();
+    const phone   = document.getElementById('f-phone').value.trim();
+    const company = document.getElementById('f-company').value.trim();
+    const message = document.getElementById('f-message').value.trim();
+
+    if (!name || !email || !message) {
+      msg.textContent = 'Please fill in your name, email, and message.';
+      msg.className = 'form-msg error';
+      return;
+    }
+
+    submit.disabled = true;
+    submit.textContent = 'Sending...';
+
+    try {
+      const res = await fetch('https://studio.b2botix.ai/api/leads', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ projectId: PROJECT_ID, name, email, phone, company, message })
+      });
+      const data = await res.json().catch(() => ({}));
+      if (res.ok) {
+        msg.textContent = 'Thank you. A member of the PV WCS technical team will be in contact shortly.';
+        msg.className = 'form-msg success';
+        form.reset();
+      } else {
+        msg.textContent = data.error || 'Something went wrong. Please try emailing us directly at proconventures@gmail.com.';
+        msg.className = 'form-msg error';
+      }
+    } catch {
+      msg.textContent = 'Unable to send. Please email us directly at proconventures@gmail.com.';
+      msg.className = 'form-msg error';
+    } finally {
+      submit.disabled = false;
+      submit.textContent = 'Request a Technical Consultation';
+    }
+  });
+})();
+
+/* ── SMOOTH ANCHOR SCROLL ──────────────────────────────── */
+document.querySelectorAll('a[href^="#"]').forEach(a => {
+  a.addEventListener('click', e => {
+    const target = document.querySelector(a.getAttribute('href'));
+    if (target) {
+      e.preventDefault();
+      const navH = parseInt(getComputedStyle(document.documentElement).getPropertyValue('--nav-h')) || 72;
+      const top = target.getBoundingClientRect().top + window.scrollY - navH - 16;
+      window.scrollTo({ top, behavior: 'smooth' });
+    }
+  });
+});
+</script>
+</body>
+</html>

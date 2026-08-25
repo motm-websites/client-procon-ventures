@@ -1,0 +1,1427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dealer & Distributor Partnership Programme | PV WCS by Procon Ventures</title>
+  <meta name="description" content="Join the PV WCS dealer and distributor partnership programme. Add a chemical-free, salt-free physical water conditioning technology to your portfolio and offer clients a genuinely different approach to hard water scale management.">
+  <meta name="theme-color" content="#222222">
+  <meta property="og:title" content="Dealer & Distributor Partnership Programme | PV WCS by Procon Ventures">
+  <meta property="og:description" content="Join the PV WCS dealer and distributor partnership programme. Add a chemical-free, salt-free physical water conditioning technology to your portfolio.">
+  <meta property="og:type" content="website">
+  <!-- DEPLOY STEP: set og:url and og:image to absolute live URLs -->
+  <meta property="og:url" content="">
+  <meta property="og:image" content="">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='4' fill='%23222222'/><path d='M8 22 Q16 8 24 22' stroke='%23ff6900' stroke-width='3' fill='none' stroke-linecap='round'/><circle cx='16' cy='14' r='3' fill='%23ff6900'/></svg>" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Inter:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    /* ── Reset & Tokens ─────────────────────────────────────────────── */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { overflow-x: clip; scroll-behavior: smooth; }
+    body { overflow-x: clip; }
+
+    :root {
+      --brand-bg: #222222;
+      --brand-fg: #e4e4e4;
+      --brand-accent: #ff6900;
+      --brand-accent-hover: #e05a00;
+      --brand-accent-muted: rgba(255,105,0,0.15);
+      --canvas: #1e1e1e;
+      --panel: #2a2a2a;
+      --panel-raised: #303030;
+      --text-primary: #e4e4e4;
+      --text-secondary: #9a9a9a;
+      --border: rgba(255,105,0,0.12);
+      --border-subtle: rgba(228,228,228,0.08);
+      --ease-out: cubic-bezier(0.22,1,0.36,1);
+      --ease-in-out: cubic-bezier(0.65,0,0.35,1);
+      --font-display: 'Syne', sans-serif;
+      --font-body: 'Inter', sans-serif;
+      --font-mono: 'JetBrains Mono', monospace;
+    }
+
+    body {
+      background-color: var(--canvas);
+      color: var(--text-primary);
+      font-family: var(--font-body);
+      font-weight: 400;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* ── Skip Link ──────────────────────────────────────────────────── */
+    .skip-link {
+      position: absolute;
+      top: -100%;
+      left: 1rem;
+      background: var(--brand-accent);
+      color: #fff;
+      padding: 0.5rem 1rem;
+      border-radius: 4px;
+      font-size: 0.875rem;
+      z-index: 9999;
+      transition: top 0.2s;
+    }
+    .skip-link:focus { top: 1rem; }
+
+    /* ── Header / Nav ───────────────────────────────────────────────── */
+    #nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 1000;
+      background: rgba(30,30,30,0.85);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--border-subtle);
+      transition: background 0.3s var(--ease-out), border-color 0.3s var(--ease-out);
+    }
+    #nav.scrolled {
+      background: rgba(22,22,22,0.96);
+      border-bottom-color: var(--border);
+    }
+    .nav-inner {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 2rem;
+      height: 68px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 2rem;
+    }
+    .nav-logo-wrap {
+      height: 40px;
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+    }
+    .nav-logo-wrap img {
+      height: 40px;
+      width: auto;
+      object-fit: contain;
+      display: block;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 0.25rem;
+      list-style: none;
+    }
+    .nav-links li { position: relative; }
+    .nav-links a {
+      display: block;
+      padding: 0.5rem 0.85rem;
+      font-family: var(--font-body);
+      font-size: 0.875rem;
+      font-weight: 500;
+      color: var(--text-secondary);
+      text-decoration: none;
+      border-radius: 6px;
+      transition: color 0.2s, background 0.2s;
+      white-space: nowrap;
+    }
+    .nav-links a:hover,
+    .nav-links a:focus-visible { color: var(--text-primary); background: var(--brand-accent-muted); }
+    .nav-links a.active { color: var(--brand-accent); }
+    .nav-cta {
+      background: var(--brand-accent);
+      color: #fff !important;
+      border-radius: 6px;
+      padding: 0.5rem 1.25rem !important;
+      font-weight: 600 !important;
+      transition: background 0.2s, transform 0.15s !important;
+    }
+    .nav-cta:hover { background: var(--brand-accent-hover) !important; color: #fff !important; transform: translateY(-1px); }
+
+    /* Hamburger */
+    .nav-toggle {
+      display: none;
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 0.5rem;
+      color: var(--text-primary);
+      flex-direction: column;
+      gap: 5px;
+    }
+    .nav-toggle span {
+      display: block;
+      width: 24px;
+      height: 2px;
+      background: currentColor;
+      border-radius: 2px;
+      transition: transform 0.25s var(--ease-out), opacity 0.2s;
+    }
+    .nav-toggle.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+    .nav-toggle.open span:nth-child(2) { opacity: 0; }
+    .nav-toggle.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+    /* Mobile nav */
+    @media (max-width: 900px) {
+      .nav-toggle { display: flex; }
+      .nav-links {
+        position: absolute;
+        top: 68px;
+        left: 0;
+        right: 0;
+        background: rgba(22,22,22,0.98);
+        border-bottom: 1px solid var(--border);
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        padding: 1rem;
+        display: none;
+      }
+      .nav-links.open { display: flex; }
+      .nav-links a { padding: 0.75rem 1rem; border-radius: 8px; }
+    }
+
+    /* ── Page Wrapper ───────────────────────────────────────────────── */
+    #main { padding-top: 68px; }
+
+    /* ── Section Shared ─────────────────────────────────────────────── */
+    .section-wrap {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 2rem;
+    }
+    .section-label {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      font-weight: 500;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--brand-accent);
+      margin-bottom: 1rem;
+      opacity: 0;
+      transform: translateY(12px);
+      transition: opacity 0.6s var(--ease-out), transform 0.6s var(--ease-out);
+    }
+    .section-heading {
+      font-family: var(--font-display);
+      font-weight: 700;
+      line-height: 1.15;
+      color: var(--text-primary);
+      opacity: 0;
+      transform: translateY(16px);
+      transition: opacity 0.7s var(--ease-out) 0.08s, transform 0.7s var(--ease-out) 0.08s;
+    }
+    .section-body {
+      color: var(--text-secondary);
+      opacity: 0;
+      transform: translateY(14px);
+      transition: opacity 0.65s var(--ease-out) 0.15s, transform 0.65s var(--ease-out) 0.15s;
+    }
+    .in .section-label,
+    .in .section-heading,
+    .in .section-body { opacity: 1; transform: none; }
+
+    /* ── Background Environment ─────────────────────────────────────── */
+    .env-layer {
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      pointer-events: none;
+      background:
+        radial-gradient(ellipse 80% 60% at 10% 20%, rgba(255,105,0,0.04) 0%, transparent 60%),
+        radial-gradient(ellipse 60% 50% at 90% 80%, rgba(255,105,0,0.03) 0%, transparent 55%);
+      animation: envDrift 60s ease-in-out infinite alternate;
+    }
+    @keyframes envDrift {
+      from { opacity: 0.7; transform: scale(1); }
+      to   { opacity: 1; transform: scale(1.04); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .env-layer { animation: none; opacity: 1; }
+    }
+
+    /* ── Hero Section ───────────────────────────────────────────────── */
+    .partners-hero {
+      position: relative;
+      min-height: 88vh;
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+      padding: 6rem 0 5rem;
+    }
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      background-image: url('assets/hero-partners.jpg');
+      background-size: cover;
+      background-position: center;
+      z-index: 0;
+    }
+    .hero-bg::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(to right, rgba(22,22,22,0.92) 35%, rgba(22,22,22,0.55) 70%, rgba(22,22,22,0.3) 100%),
+        linear-gradient(to bottom, rgba(22,22,22,0.3) 0%, rgba(22,22,22,0.0) 40%, rgba(22,22,22,0.75) 100%);
+    }
+    .hero-content {
+      position: relative;
+      z-index: 1;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 2rem;
+      max-width: 760px;
+      margin-left: 4rem;
+    }
+    @media (max-width: 768px) { .hero-content { margin-left: 0; margin: 0 auto; } }
+    .hero-eyebrow {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--brand-accent);
+      margin-bottom: 1.25rem;
+      opacity: 0;
+      transform: translateY(10px);
+      transition: opacity 0.6s var(--ease-out), transform 0.6s var(--ease-out);
+    }
+    .hero-heading {
+      font-family: var(--font-display);
+      font-size: clamp(2rem, 5vw, 3.5rem);
+      font-weight: 800;
+      line-height: 1.1;
+      color: var(--text-primary);
+      margin-bottom: 1.75rem;
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.75s var(--ease-out) 0.1s, transform 0.75s var(--ease-out) 0.1s;
+    }
+    .hero-heading em {
+      font-style: normal;
+      color: var(--brand-accent);
+    }
+    .hero-body {
+      font-size: 1.0625rem;
+      line-height: 1.7;
+      color: rgba(228,228,228,0.8);
+      max-width: 62ch;
+      margin-bottom: 2.5rem;
+      opacity: 0;
+      transform: translateY(16px);
+      transition: opacity 0.7s var(--ease-out) 0.2s, transform 0.7s var(--ease-out) 0.2s;
+    }
+    .hero-cta-row {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+      opacity: 0;
+      transform: translateY(14px);
+      transition: opacity 0.65s var(--ease-out) 0.3s, transform 0.65s var(--ease-out) 0.3s;
+    }
+    .hero-loaded .hero-eyebrow,
+    .hero-loaded .hero-heading,
+    .hero-loaded .hero-body,
+    .hero-loaded .hero-cta-row { opacity: 1; transform: none; }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      padding: 0.875rem 2rem;
+      border-radius: 8px;
+      font-family: var(--font-body);
+      font-size: 0.9375rem;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      border: none;
+      transition: background 0.2s, color 0.2s, transform 0.15s, box-shadow 0.2s;
+      white-space: nowrap;
+    }
+    .btn-primary {
+      background: var(--brand-accent);
+      color: #fff;
+      box-shadow: 0 4px 24px rgba(255,105,0,0.3);
+    }
+    .btn-primary:hover { background: var(--brand-accent-hover); transform: translateY(-2px); box-shadow: 0 8px 32px rgba(255,105,0,0.4); }
+    .btn-ghost {
+      background: transparent;
+      color: var(--text-primary);
+      border: 1px solid var(--border-subtle);
+    }
+    .btn-ghost:hover { border-color: var(--brand-accent); color: var(--brand-accent); transform: translateY(-2px); }
+    @media (pointer: coarse) {
+      .btn { min-height: 44px; }
+    }
+    :focus-visible { outline: 2px solid var(--brand-accent); outline-offset: 3px; }
+
+    /* ── Marquee Strip ──────────────────────────────────────────────── */
+    .marquee-section {
+      border-top: 1px solid var(--border-subtle);
+      border-bottom: 1px solid var(--border-subtle);
+      background: rgba(42,42,42,0.5);
+      padding: 1rem 0;
+      overflow: hidden;
+    }
+    .marquee-track-wrap {
+      display: flex;
+      overflow: hidden;
+      mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);
+      -webkit-mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);
+    }
+    .marquee-track {
+      display: flex;
+      gap: 0;
+      animation: marqueeScroll 36s linear infinite;
+      flex-shrink: 0;
+      min-width: 100%;
+    }
+    .marquee-track-wrap:hover .marquee-track { animation-play-state: paused; }
+    @keyframes marqueeScroll {
+      from { transform: translateX(0); }
+      to   { transform: translateX(-50%); }
+    }
+    .marquee-item {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      padding: 0 2.5rem;
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--text-secondary);
+      white-space: nowrap;
+    }
+    .marquee-dot {
+      width: 4px;
+      height: 4px;
+      border-radius: 50%;
+      background: var(--brand-accent);
+      flex-shrink: 0;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .marquee-track { animation: none; }
+    }
+
+    /* ── Audience Fit Section ───────────────────────────────────────── */
+    .audience-section {
+      padding: 7rem 0;
+      position: relative;
+    }
+    .audience-header {
+      margin-bottom: 4rem;
+    }
+    .audience-header .section-heading {
+      font-size: clamp(1.75rem, 3.5vw, 2.75rem);
+      margin-bottom: 1.25rem;
+    }
+    .audience-header .section-body {
+      font-size: 1.0625rem;
+      max-width: 68ch;
+      line-height: 1.7;
+    }
+    .audience-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+      gap: 1.5rem;
+    }
+    .audience-card {
+      background: var(--panel);
+      border: 1px solid var(--border-subtle);
+      border-radius: 12px;
+      padding: 2rem;
+      position: relative;
+      overflow: hidden;
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.6s var(--ease-out), transform 0.6s var(--ease-out),
+                  border-color 0.25s, background 0.25s;
+    }
+    .audience-card::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(135deg, rgba(255,105,0,0.05) 0%, transparent 60%);
+      opacity: 0;
+      transition: opacity 0.3s;
+    }
+    .audience-card:hover { border-color: var(--border); background: var(--panel-raised); }
+    .audience-card:hover::before { opacity: 1; }
+    .audience-card.in { opacity: 1; transform: none; }
+    .audience-card-num {
+      font-family: var(--font-mono);
+      font-size: 0.65rem;
+      letter-spacing: 0.12em;
+      color: var(--brand-accent);
+      margin-bottom: 0.75rem;
+      text-transform: uppercase;
+    }
+    .audience-card-title {
+      font-family: var(--font-display);
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-bottom: 0.875rem;
+      line-height: 1.25;
+    }
+    .audience-card-text {
+      font-size: 0.9375rem;
+      color: var(--text-secondary);
+      line-height: 1.65;
+    }
+    .audience-card-accent {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      height: 2px;
+      background: linear-gradient(to right, var(--brand-accent), transparent);
+      opacity: 0;
+      transition: opacity 0.3s;
+    }
+    .audience-card:hover .audience-card-accent { opacity: 1; }
+
+    /* ── Benefits Section ───────────────────────────────────────────── */
+    .benefits-section {
+      padding: 7rem 0;
+      background: linear-gradient(to bottom, var(--canvas), rgba(42,42,42,0.3), var(--canvas));
+      position: relative;
+    }
+    .benefits-image-banner {
+      position: relative;
+      border-radius: 16px;
+      overflow: hidden;
+      margin-bottom: 5rem;
+      height: 320px;
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.8s var(--ease-out), transform 0.8s var(--ease-out);
+    }
+    .benefits-image-banner.in { opacity: 1; transform: none; }
+    .benefits-image-banner img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .benefits-image-banner::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to right, rgba(22,22,22,0.8) 0%, rgba(22,22,22,0.3) 50%, rgba(22,22,22,0.6) 100%);
+    }
+    .benefits-image-overlay {
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      display: flex;
+      align-items: center;
+      padding: 3rem;
+    }
+    .benefits-image-text {
+      max-width: 520px;
+    }
+    .benefits-image-text .section-heading {
+      font-size: clamp(1.5rem, 3vw, 2.25rem);
+      margin-bottom: 1rem;
+    }
+    .benefits-image-text .section-body {
+      font-size: 1rem;
+      max-width: 60ch;
+    }
+    .benefits-image-text .section-heading,
+    .benefits-image-text .section-body { opacity: 1; transform: none; }
+    .benefits-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(360px, 1fr));
+      gap: 1.5rem;
+    }
+    .benefit-card {
+      background: var(--panel);
+      border: 1px solid var(--border-subtle);
+      border-radius: 12px;
+      padding: 2rem 2rem 2rem;
+      position: relative;
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.6s var(--ease-out), transform 0.6s var(--ease-out),
+                  border-color 0.25s, box-shadow 0.25s;
+    }
+    .benefit-card:hover {
+      border-color: rgba(255,105,0,0.25);
+      box-shadow: 0 8px 32px rgba(255,105,0,0.08);
+    }
+    .benefit-card.in { opacity: 1; transform: none; }
+    .benefit-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 10px;
+      background: var(--brand-accent-muted);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 1.25rem;
+      flex-shrink: 0;
+    }
+    .benefit-icon svg { width: 22px; height: 22px; stroke: var(--brand-accent); fill: none; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
+    .benefit-title {
+      font-family: var(--font-display);
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-bottom: 0.75rem;
+      line-height: 1.3;
+    }
+    .benefit-text {
+      font-size: 0.9375rem;
+      color: var(--text-secondary);
+      line-height: 1.65;
+    }
+
+    /* ── CTA / Contact Form Section ─────────────────────────────────── */
+    .cta-form-section {
+      padding: 7rem 0;
+      position: relative;
+    }
+    .cta-form-inner {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 5rem;
+      align-items: start;
+    }
+    @media (max-width: 900px) {
+      .cta-form-inner { grid-template-columns: 1fr; gap: 3rem; }
+    }
+    .cta-left .section-heading {
+      font-size: clamp(1.75rem, 3vw, 2.5rem);
+      margin-bottom: 1.25rem;
+    }
+    .cta-left .section-body {
+      font-size: 1rem;
+      max-width: 60ch;
+      line-height: 1.75;
+      margin-bottom: 2.5rem;
+    }
+    .contact-detail-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.875rem;
+      opacity: 0;
+      transform: translateY(12px);
+      transition: opacity 0.6s var(--ease-out) 0.25s, transform 0.6s var(--ease-out) 0.25s;
+    }
+    .in .contact-detail-list { opacity: 1; transform: none; }
+    .contact-detail {
+      display: flex;
+      align-items: baseline;
+      gap: 0.875rem;
+    }
+    .contact-detail-label {
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--brand-accent);
+      min-width: 56px;
+      flex-shrink: 0;
+    }
+    .contact-detail-value {
+      font-size: 0.9375rem;
+      color: var(--text-secondary);
+      line-height: 1.5;
+    }
+    .contact-detail-value a {
+      color: var(--text-secondary);
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+    .contact-detail-value a:hover { color: var(--brand-accent); }
+
+    /* Form */
+    .form-wrap {
+      background: var(--panel);
+      border: 1px solid var(--border-subtle);
+      border-radius: 16px;
+      padding: 2.5rem;
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.7s var(--ease-out) 0.1s, transform 0.7s var(--ease-out) 0.1s;
+    }
+    .in .form-wrap { opacity: 1; transform: none; }
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+    }
+    @media (max-width: 560px) { .form-row { grid-template-columns: 1fr; } }
+    .form-field {
+      display: flex;
+      flex-direction: column;
+      gap: 0.375rem;
+      margin-bottom: 1.125rem;
+    }
+    .form-field label {
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--text-secondary);
+    }
+    .form-field input,
+    .form-field textarea,
+    .form-field select {
+      background: var(--canvas);
+      border: 1px solid var(--border-subtle);
+      border-radius: 8px;
+      padding: 0.75rem 1rem;
+      color: var(--text-primary);
+      font-family: var(--font-body);
+      font-size: 0.9375rem;
+      transition: border-color 0.2s, box-shadow 0.2s;
+      width: 100%;
+      appearance: none;
+      -webkit-appearance: none;
+    }
+    .form-field input::placeholder,
+    .form-field textarea::placeholder { color: rgba(154,154,154,0.5); }
+    .form-field input:focus,
+    .form-field textarea:focus,
+    .form-field select:focus {
+      outline: none;
+      border-color: var(--brand-accent);
+      box-shadow: 0 0 0 3px rgba(255,105,0,0.12);
+    }
+    .form-field textarea { resize: vertical; min-height: 120px; }
+    .form-submit-btn {
+      width: 100%;
+      background: var(--brand-accent);
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      padding: 1rem 2rem;
+      font-family: var(--font-body);
+      font-size: 1rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.2s, transform 0.15s, box-shadow 0.2s;
+      box-shadow: 0 4px 20px rgba(255,105,0,0.28);
+      min-height: 44px;
+    }
+    .form-submit-btn:hover { background: var(--brand-accent-hover); transform: translateY(-2px); box-shadow: 0 8px 28px rgba(255,105,0,0.38); }
+    .form-submit-btn:disabled { opacity: 0.6; cursor: not-allowed; transform: none; }
+    .form-message {
+      margin-top: 1rem;
+      padding: 0.875rem 1rem;
+      border-radius: 8px;
+      font-size: 0.9rem;
+      display: none;
+    }
+    .form-message.success {
+      background: rgba(34,197,94,0.12);
+      border: 1px solid rgba(34,197,94,0.25);
+      color: #86efac;
+      display: block;
+    }
+    .form-message.error {
+      background: rgba(255,105,0,0.1);
+      border: 1px solid rgba(255,105,0,0.25);
+      color: #fdba74;
+      display: block;
+    }
+
+    /* ── Divider SVG ─────────────────────────────────────────────────── */
+    .section-divider {
+      display: block;
+      width: 100%;
+      height: 2px;
+      position: relative;
+      overflow: visible;
+    }
+    .divider-line {
+      stroke: url(#divGrad);
+      stroke-width: 1;
+      fill: none;
+      stroke-dasharray: 800;
+      stroke-dashoffset: 800;
+      transition: stroke-dashoffset 1.2s var(--ease-out);
+    }
+    .in .divider-line { stroke-dashoffset: 0; }
+
+    /* ── Footer ─────────────────────────────────────────────────────── */
+    #site-footer {
+      background: rgba(20,20,20,0.95);
+      border-top: 1px solid var(--border-subtle);
+      padding: 4rem 0 2rem;
+    }
+    .footer-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 2rem;
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 1.5fr;
+      gap: 3rem;
+      margin-bottom: 3rem;
+    }
+    @media (max-width: 900px) { .footer-grid { grid-template-columns: 1fr 1fr; } }
+    @media (max-width: 560px) { .footer-grid { grid-template-columns: 1fr; } }
+    .footer-brand img {
+      height: 36px;
+      width: auto;
+      object-fit: contain;
+      margin-bottom: 1rem;
+      display: block;
+    }
+    .footer-tagline {
+      font-size: 0.875rem;
+      color: var(--text-secondary);
+      line-height: 1.6;
+      max-width: 32ch;
+      margin-bottom: 1.25rem;
+    }
+    .footer-col-title {
+      font-family: var(--font-mono);
+      font-size: 0.67rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--brand-accent);
+      margin-bottom: 1rem;
+    }
+    .footer-links {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+    }
+    .footer-links a {
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+    .footer-links a:hover { color: var(--text-primary); }
+    .footer-contact-info {
+      display: flex;
+      flex-direction: column;
+      gap: 0.625rem;
+    }
+    .footer-contact-info a {
+      font-size: 0.875rem;
+      color: var(--text-secondary);
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+    .footer-contact-info a:hover { color: var(--brand-accent); }
+    .footer-contact-info span {
+      font-size: 0.875rem;
+      color: var(--text-secondary);
+      line-height: 1.5;
+    }
+    .footer-bottom {
+      border-top: 1px solid var(--border-subtle);
+      padding-top: 1.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+    .footer-copy {
+      font-size: 0.8125rem;
+      color: rgba(154,154,154,0.6);
+    }
+    .footer-legal-nav {
+      display: flex;
+      gap: 1.5rem;
+    }
+    .footer-legal-nav a {
+      font-size: 0.8125rem;
+      color: rgba(154,154,154,0.6);
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+    .footer-legal-nav a:hover { color: var(--text-secondary); }
+
+    /* ── Scroll Progress Bar ─────────────────────────────────────────── */
+    .progress-bar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 2px;
+      background: var(--brand-accent);
+      z-index: 9999;
+      width: 0%;
+      transition: width 0.1s linear;
+    }
+
+    /* ── Utility ─────────────────────────────────────────────────────── */
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0,0,0,0);
+      white-space: nowrap;
+      border-width: 0;
+    }
+
+    /* ── Reduced Motion ──────────────────────────────────────────────── */
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        transition-delay: 0ms !important;
+      }
+      .section-label,
+      .section-heading,
+      .section-body,
+      .hero-eyebrow,
+      .hero-heading,
+      .hero-body,
+      .hero-cta-row,
+      .audience-card,
+      .benefit-card,
+      .benefits-image-banner,
+      .contact-detail-list,
+      .form-wrap { opacity: 1; transform: none; }
+    }
+
+    /* ── Overflow guard ──────────────────────────────────────────────── */
+    html { overflow-x: hidden; }
+    html { overflow-x: clip; }
+    body { overflow-x: hidden; }
+    body { overflow-x: clip; }
+  </style>
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to main content</a>
+  <div class="env-layer" aria-hidden="true"></div>
+  <div class="progress-bar" id="progressBar" role="progressbar" aria-hidden="true"></div>
+
+  <!-- Header -->
+  <nav id="nav" role="navigation" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="/" class="nav-logo-wrap" aria-label="PV WCS by Procon Ventures – Home">
+        <img src="https://www.proconventurespl.com/wp-content/uploads/2025/09/7939682.png"
+             alt="PV WCS by Procon Ventures"
+             loading="eager"
+             decoding="async">
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Toggle navigation menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks" role="list">
+        <li><a href="/how-it-works">How It Works</a></li>
+        <li><a href="/applications">Applications</a></li>
+        <li><a href="/why-pv-wcs">Why PV WCS</a></li>
+        <li><a href="/partners" class="active" aria-current="page">Partners</a></li>
+        <li><a href="/resources">Resources</a></li>
+        <li><a href="/insights">Insights</a></li>
+        <li><a href="/partners#partners-cta" class="nav-cta btn">Enquire Now</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main id="main" tabindex="-1">
+
+    <!-- ── Hero ──────────────────────────────────────────────────────── -->
+    <section class="partners-hero" id="partners-hero" aria-labelledby="hero-heading">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="hero-content">
+        <p class="hero-eyebrow">PV WCS — Dealer &amp; Distributor Programme</p>
+        <h1 class="hero-heading" id="hero-heading">
+          Add a <em>Chemical-Free</em> Water Conditioning Technology to Your Portfolio
+        </h1>
+        <p class="hero-body">
+          Hard water scale is a persistent, costly problem across industrial and commercial water systems. Most treatment approaches respond to it with chemicals, salt, or both. PV WCS takes a different route: a physical water conditioning technology that changes the behaviour of dissolved minerals so they form microscopic, non-adherent crystals — no chemical dosing, no salt, no recurring consumables, and a 5-year product warranty.
+        </p>
+        <div class="hero-cta-row">
+          <a href="#partners-cta" class="btn btn-primary">Enquire About Partnership</a>
+          <a href="#who-should-partner" class="btn btn-ghost">Who Is This For?</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Marquee ────────────────────────────────────────────────────── -->
+    <div class="marquee-section" aria-hidden="true">
+      <div class="marquee-track-wrap">
+        <div class="marquee-track" id="marqueeTrack">
+          <span class="marquee-item"><span class="marquee-dot"></span>Water Treatment Companies</span>
+          <span class="marquee-item"><span class="marquee-dot"></span>HVAC Providers</span>
+          <span class="marquee-item"><span class="marquee-dot"></span>Industrial Equipment Dealers</span>
+          <span class="marquee-item"><span class="marquee-dot"></span>Engineering Consultants</span>
+          <span class="marquee-item"><span class="marquee-dot"></span>Industrial Integrators</span>
+          <span class="marquee-item"><span class="marquee-dot"></span>Chemical-Free Conditioning</span>
+          <span class="marquee-item"><span class="marquee-dot"></span>5-Year Product Warranty</span>
+          <span class="marquee-item"><span class="marquee-dot"></span>No Recurring Consumables</span>
+          <span class="marquee-item"><span class="marquee-dot"></span>Technical Support Included</span>
+          <span class="marquee-item"><span class="marquee-dot"></span>Application Assessment</span>
+          <span class="marquee-item"><span class="marquee-dot"></span>Scale Management Solutions</span>
+          <span class="marquee-item"><span class="marquee-dot"></span>Water Treatment Companies</span>
+          <span class="marquee-item"><span class="marquee-dot"></span>HVAC Providers</span>
+          <span class="marquee-item"><span class="marquee-dot"></span>Industrial Equipment Dealers</span>
+          <span class="marquee-item"><span class="marquee-dot"></span>Engineering Consultants</span>
+          <span class="marquee-item"><span class="marquee-dot"></span>Industrial Integrators</span>
+          <span class="marquee-item"><span class="marquee-dot"></span>Chemical-Free Conditioning</span>
+          <span class="marquee-item"><span class="marquee-dot"></span>5-Year Product Warranty</span>
+          <span class="marquee-item"><span class="marquee-dot"></span>No Recurring Consumables</span>
+          <span class="marquee-item"><span class="marquee-dot"></span>Technical Support Included</span>
+          <span class="marquee-item"><span class="marquee-dot"></span>Application Assessment</span>
+          <span class="marquee-item"><span class="marquee-dot"></span>Scale Management Solutions</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── Who Should Partner ─────────────────────────────────────────── -->
+    <section class="audience-section" id="who-should-partner" aria-labelledby="audience-heading">
+      <div class="section-wrap">
+
+        <!-- SVG divider -->
+        <svg class="section-divider observe-me" width="100%" height="2" viewBox="0 0 800 2" preserveAspectRatio="none" aria-hidden="true" style="margin-bottom:3rem;">
+          <defs>
+            <linearGradient id="divGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#ff6900" stop-opacity="0"/>
+              <stop offset="30%" stop-color="#ff6900" stop-opacity="0.8"/>
+              <stop offset="70%" stop-color="#ff6900" stop-opacity="0.8"/>
+              <stop offset="100%" stop-color="#ff6900" stop-opacity="0"/>
+            </linearGradient>
+          </defs>
+          <line class="divider-line" x1="0" y1="1" x2="800" y2="1"/>
+        </svg>
+
+        <div class="audience-header observe-me">
+          <p class="section-label">Who Is This Programme For?</p>
+          <h2 class="section-heading" id="audience-heading">Built Around Your Context</h2>
+          <p class="section-body">
+            The PV WCS partnership programme is designed for businesses that already serve industrial or commercial clients dealing with water quality and system performance challenges. If scale management, equipment efficiency, or sustainability form part of the conversations you regularly have with your clients, this programme is built around your context.
+          </p>
+        </div>
+
+        <div class="audience-grid">
+          <article class="audience-card observe-card" aria-labelledby="aud-1-title">
+            <p class="audience-card-num">01 — Partner Profile</p>
+            <h3 class="audience-card-title" id="aud-1-title">Water Treatment Companies</h3>
+            <p class="audience-card-text">Your clients already understand the cost of scale in pipelines, cooling systems, and process equipment. PV WCS gives you a physical, chemical-free conditioning technology to offer alongside or instead of conventional chemical treatment programmes. It does not remove hardness minerals but changes their crystalline structure so they do not adhere to surfaces — a technically distinct addition to your service portfolio.</p>
+            <div class="audience-card-accent" aria-hidden="true"></div>
+          </article>
+          <article class="audience-card observe-card" aria-labelledby="aud-2-title">
+            <p class="audience-card-num">02 — Partner Profile</p>
+            <h3 class="audience-card-title" id="aud-2-title">HVAC Providers and Contractors</h3>
+            <p class="audience-card-text">Scale formation inside HVAC systems, heat exchangers, and chilled water circuits reduces heat-transfer efficiency and shortens equipment service intervals. As an HVAC provider, you are well-placed to identify where hard water is affecting system performance and to recommend PV WCS as a conditioning approach that can be assessed and integrated into existing pipework.</p>
+            <div class="audience-card-accent" aria-hidden="true"></div>
+          </article>
+          <article class="audience-card observe-card" aria-labelledby="aud-3-title">
+            <p class="audience-card-num">03 — Partner Profile</p>
+            <h3 class="audience-card-title" id="aud-3-title">Industrial Equipment Dealers</h3>
+            <p class="audience-card-text">Dealers supplying boilers, heat exchangers, cooling towers, or process equipment to industrial facilities frequently encounter clients who struggle with scale-related maintenance and downtime. PV WCS offers a complementary product that directly addresses a core operational problem your clients face, without requiring them to take on chemical handling, storage, or disposal.</p>
+            <div class="audience-card-accent" aria-hidden="true"></div>
+          </article>
+          <article class="audience-card observe-card" aria-labelledby="aud-4-title">
+            <p class="audience-card-num">04 — Partner Profile</p>
+            <h3 class="audience-card-title" id="aud-4-title">Engineering Consultants</h3>
+            <p class="audience-card-text">Consultants specifying water system designs for industrial and commercial facilities have increasing pressure to consider sustainability alongside performance and cost. PV WCS supports that brief: no chemical dosing, no salt discharge, minimal maintenance requirements, and a 5-year product warranty. Procon Ventures provides technical documentation and application assessment support to assist in specification decisions.</p>
+            <div class="audience-card-accent" aria-hidden="true"></div>
+          </article>
+          <article class="audience-card observe-card" aria-labelledby="aud-5-title">
+            <p class="audience-card-num">05 — Partner Profile</p>
+            <h3 class="audience-card-title" id="aud-5-title">Industrial Integrators</h3>
+            <p class="audience-card-text">Businesses integrating water, process, or utility systems for manufacturing, food processing, textile, power, or chemical industry clients need equipment that can be assessed for compatibility with existing pipework configurations. PV WCS is evaluated on an application-specific basis, and Procon Ventures provides technical consultation to determine suitability before recommendation.</p>
+            <div class="audience-card-accent" aria-hidden="true"></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Partnership Benefits ───────────────────────────────────────── -->
+    <section class="benefits-section" id="partnership-benefits" aria-labelledby="benefits-heading">
+      <div class="section-wrap">
+
+        <div class="benefits-image-banner observe-me" role="img" aria-label="Industrial professionals reviewing technical documentation beside heat exchanger equipment">
+          <img src="assets/partnership-handshake.jpg" alt="Industrial professionals reviewing technical documentation beside heat exchanger equipment in a manufacturing facility" loading="lazy" decoding="async">
+          <div class="benefits-image-overlay">
+            <div class="benefits-image-text">
+              <h2 class="section-heading" id="benefits-heading">What the Partnership Gives You</h2>
+              <p class="section-body">Backed by a defined physical mechanism, a 5-year product warranty, and a team that supports you through assessment, specification, and client conversations.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="benefits-grid">
+          <article class="benefit-card observe-card" aria-labelledby="ben-1-title">
+            <div class="benefit-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M9 3H5a2 2 0 0 0-2 2v4m6-6h10a2 2 0 0 1 2 2v4M9 3v18m0 0h10a2 2 0 0 0 2-2V9M9 21H5a2 2 0 0 1-2-2V9m0 0h18"/></svg>
+            </div>
+            <h3 class="benefit-title" id="ben-1-title">A Differentiated Technology, Not Another Chemical Programme</h3>
+            <p class="benefit-text">PV WCS works through a physical process that changes how dissolved calcium and magnesium behave: they crystallise in suspension rather than adhering to pipe walls and heat-transfer surfaces. For clients in industries such as food processing, healthcare, or manufacturing where chemical handling is operationally or regulatorily inconvenient, this distinction is often decisive. You can offer something genuinely different.</p>
+          </article>
+          <article class="benefit-card observe-card" aria-labelledby="ben-2-title">
+            <div class="benefit-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <h3 class="benefit-title" id="ben-2-title">No Recurring Consumables for Your Clients</h3>
+            <p class="benefit-text">Conventional chemical treatment programmes create an ongoing commercial and operational dependency. Salt-based softeners require regular salt replenishment and generate brine discharge. PV WCS requires minimal to no recurring consumables after installation. For clients managing tight operational budgets or sustainability targets, this is a concrete, practical difference with direct bearing on their cost structure.</p>
+          </article>
+          <article class="benefit-card observe-card" aria-labelledby="ben-3-title">
+            <div class="benefit-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+            </div>
+            <h3 class="benefit-title" id="ben-3-title">Application Assessment Support from Procon Ventures</h3>
+            <p class="benefit-text">PV WCS is not a one-size-fits-all product. Suitability depends on system configuration, water hardness levels, flow rates, and the specific equipment involved. Procon Ventures provides application-specific assessment and recommendation support so you can engage clients with technical confidence rather than general claims — backed by a structured evaluation process, not just a product brochure.</p>
+          </article>
+          <article class="benefit-card observe-card" aria-labelledby="ben-4-title">
+            <div class="benefit-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <h3 class="benefit-title" id="ben-4-title">Expert Technical Support at Every Stage</h3>
+            <p class="benefit-text">Procon Ventures provides technical support across the full partner journey: pre-sale application assessment to determine whether PV WCS is suitable for a given system, technical documentation and brochures to support your client conversations, and consultation support during specification. When your client asks a specific question about flow velocity thresholds, pipe material compatibility, or installation requirements, you have a technical team behind you.</p>
+          </article>
+          <article class="benefit-card observe-card" aria-labelledby="ben-5-title">
+            <div class="benefit-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>
+            </div>
+            <h3 class="benefit-title" id="ben-5-title">5-Year Product Warranty Backing</h3>
+            <p class="benefit-text">PV WCS carries a 5-year product warranty. For dealers and distributors presenting the technology to industrial and commercial clients, this is a concrete commitment that supports client confidence without requiring you to overstate performance claims. Industrial buyers assessing capital equipment purchases want to know the product stands behind its specification. The warranty provides that assurance in formal terms.</p>
+          </article>
+          <article class="benefit-card observe-card" aria-labelledby="ben-6-title">
+            <div class="benefit-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm0 18a8 8 0 1 1 8-8 8 8 0 0 1-8 8z"/><path d="M12 6v6l4 2"/></svg>
+            </div>
+            <h3 class="benefit-title" id="ben-6-title">A Sustainability-Aware Positioning</h3>
+            <p class="benefit-text">Industrial and commercial operators across sectors face growing pressure to reduce chemical usage, lower environmental impact, and demonstrate responsible resource management. PV WCS conditioning involves no chemical dosing and no salt discharge, which directly addresses aspects of that pressure at the equipment level. For partners whose clients are working toward sustainability or environmental performance targets, this gives you a technically grounded point to raise.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── CTA / Contact Form ─────────────────────────────────────────── -->
+    <section class="cta-form-section" id="partners-cta" aria-labelledby="cta-heading">
+      <div class="section-wrap">
+
+        <!-- SVG divider -->
+        <svg class="section-divider observe-me" width="100%" height="2" viewBox="0 0 800 2" preserveAspectRatio="none" aria-hidden="true" style="margin-bottom:4rem;">
+          <line class="divider-line" x1="0" y1="1" x2="800" y2="1" stroke="url(#divGrad2)" stroke-width="1" fill="none" stroke-dasharray="800" stroke-dashoffset="800"/>
+          <defs>
+            <linearGradient id="divGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#ff6900" stop-opacity="0"/>
+              <stop offset="30%" stop-color="#ff6900" stop-opacity="0.8"/>
+              <stop offset="70%" stop-color="#ff6900" stop-opacity="0.8"/>
+              <stop offset="100%" stop-color="#ff6900" stop-opacity="0"/>
+            </linearGradient>
+          </defs>
+        </svg>
+
+        <div class="cta-form-inner observe-me">
+          <div class="cta-left">
+            <p class="section-label">Partnership Enquiry</p>
+            <h2 class="section-heading" id="cta-heading">Start a Partnership Conversation</h2>
+            <p class="section-body">
+              If you serve industrial or commercial clients who are dealing with hard water scale, maintenance costs, or equipment performance issues and you want to understand how PV WCS fits your portfolio, get in touch with Procon Ventures.
+              <br><br>
+              Complete the enquiry form with your company name, your role, the region you operate in, and a brief description of the type of partnership or application you have in mind. The Procon Ventures team will review your enquiry and follow up with relevant technical information and next steps.
+            </p>
+            <address class="contact-detail-list" style="font-style:normal;">
+              <div class="contact-detail">
+                <span class="contact-detail-label">Email</span>
+                <span class="contact-detail-value">
+                  <a href="mailto:proconventures@gmail.com">proconventures@gmail.com</a>
+                </span>
+              </div>
+              <div class="contact-detail">
+                <span class="contact-detail-label">Phone</span>
+                <span class="contact-detail-value">
+                  <a href="tel:+919893202509">+91 9893202509</a>
+                </span>
+              </div>
+              <div class="contact-detail">
+                <span class="contact-detail-label">Address</span>
+                <span class="contact-detail-value">
+                  1916, Scheme No. 114, Part 1,<br>
+                  Niranjanpur Road, Indore,<br>
+                  Madhya Pradesh, 452001, India
+                </span>
+              </div>
+              <div class="contact-detail">
+                <span class="contact-detail-label">YouTube</span>
+                <span class="contact-detail-value">
+                  <a href="https://www.youtube.com/@proconventures" target="_blank" rel="noopener noreferrer">@proconventures</a>
+                </span>
+              </div>
+            </address>
+          </div>
+
+          <div class="form-wrap">
+            <form id="partnerForm" novalidate aria-label="Partnership enquiry form">
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="pf-name">Name</label>
+                  <input type="text" id="pf-name" name="name" placeholder="Your full name" autocomplete="name" required>
+                </div>
+                <div class="form-field">
+                  <label for="pf-email">Email</label>
+                  <input type="email" id="pf-email" name="email" placeholder="your@email.com" autocomplete="email" required>
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="pf-phone">Phone</label>
+                  <input type="tel" id="pf-phone" name="phone" placeholder="+91 00000 00000" autocomplete="tel">
+                </div>
+                <div class="form-field">
+                  <label for="pf-company">Company</label>
+                  <input type="text" id="pf-company" name="company" placeholder="Company or organisation" autocomplete="organization">
+                </div>
+              </div>
+              <div class="form-field">
+                <label for="pf-message">Nature of Enquiry</label>
+                <textarea id="pf-message" name="message" placeholder="Describe your role, the region you operate in, and the type of partnership or application you have in mind." rows="5" required></textarea>
+              </div>
+              <button type="submit" class="form-submit-btn" id="partnerSubmitBtn">Submit Partnership Enquiry</button>
+              <div class="form-message" id="partnerFormMsg" role="alert" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ── Footer ────────────────────────────────────────────────────────── -->
+  <footer id="site-footer" aria-label="Site footer">
+    <div class="footer-inner">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="/" aria-label="PV WCS by Procon Ventures – Home">
+            <img src="https://www.proconventurespl.com/wp-content/uploads/2025/09/7939682.png"
+                 alt="PV WCS by Procon Ventures"
+                 loading="lazy"
+                 decoding="async">
+          </a>
+          <p class="footer-tagline">Don't Fight Hard Water. Change Its Behaviour. A physical approach to water conditioning for industrial and commercial systems.</p>
+        </div>
+        <div>
+          <p class="footer-col-title">Navigation</p>
+          <ul class="footer-links" role="list">
+            <li><a href="/how-it-works">How It Works</a></li>
+            <li><a href="/applications">Applications</a></li>
+            <li><a href="/why-pv-wcs">Why PV WCS</a></li>
+            <li><a href="/partners">Partners</a></li>
+            <li><a href="/resources">Resources</a></li>
+            <li><a href="/insights">Insights</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer-col-title">Partner Types</p>
+          <ul class="footer-links" role="list">
+            <li><a href="/partners#who-should-partner">Water Treatment</a></li>
+            <li><a href="/partners#who-should-partner">HVAC Providers</a></li>
+            <li><a href="/partners#who-should-partner">Equipment Dealers</a></li>
+            <li><a href="/partners#who-should-partner">Engineering Consultants</a></li>
+            <li><a href="/partners#who-should-partner">Integrators</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer-col-title">Contact</p>
+          <address class="footer-contact-info" style="font-style:normal;">
+            <a href="mailto:proconventures@gmail.com">proconventures@gmail.com</a>
+            <a href="tel:+919893202509">+91 9893202509</a>
+            <span>1916, Scheme No. 114, Part 1, Niranjanpur Road, Indore, MP 452001, India</span>
+            <a href="https://www.youtube.com/@proconventures" target="_blank" rel="noopener noreferrer">YouTube Channel</a>
+            <a href="https://www.proconventurespl.com" target="_blank" rel="noopener noreferrer">proconventurespl.com</a>
+          </address>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copy">&copy; 2025 Procon Ventures. All rights reserved.</p>
+        <nav class="footer-legal-nav" aria-label="Legal navigation">
+          <a href="/">Privacy Policy</a>
+          <a href="/">Terms of Use</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    'use strict';
+
+    const PROJECT_ID = "procon-ventures";
+
+    /* ── Progress Bar ─────────────────────────────────────────────────── */
+    const progressBar = document.getElementById('progressBar');
+    function updateProgress() {
+      const scrolled = window.scrollY;
+      const total = document.documentElement.scrollHeight - window.innerHeight;
+      const pct = total > 0 ? (scrolled / total) * 100 : 0;
+      progressBar.style.width = pct + '%';
+    }
+    window.addEventListener('scroll', updateProgress, { passive: true });
+
+    /* ── Nav scroll state ─────────────────────────────────────────────── */
+    const navEl = document.getElementById('nav');
+    function updateNav() {
+      navEl.classList.toggle('scrolled', window.scrollY > 40);
+    }
+    window.addEventListener('scroll', updateNav, { passive: true });
+    updateNav();
+
+    /* ── Mobile nav toggle ────────────────────────────────────────────── */
+    const navToggle = document.getElementById('navToggle');
+    const navLinks = document.getElementById('navLinks');
+    navToggle.addEventListener('click', () => {
+      const isOpen = navLinks.classList.toggle('open');
+      navToggle.classList.toggle('open', isOpen);
+      navToggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+    navLinks.querySelectorAll('a').forEach(a => {
+      a.addEventListener('click', () => {
+        navLinks.classList.remove('open');
+        navToggle.classList.remove('open');
+        navToggle.setAttribute('aria-expanded', 'false');
+      });
+    });
+
+    /* ── Hero entrance ────────────────────────────────────────────────── */
+    const heroSection = document.querySelector('.partners-hero');
+    if (heroSection) {
+      requestAnimationFrame(() => {
+        heroSection.classList.add('hero-loaded');
+      });
+    }
+
+    /* ── Intersection Observer for sections ────────────────────────────── */
+    const observerOpts = { threshold: 0.12, rootMargin: '0px 0px -40px 0px' };
+    const sectionObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('in');
+          sectionObserver.unobserve(entry.target);
+        }
+      });
+    }, observerOpts);
+
+    document.querySelectorAll('.observe-me').forEach(el => sectionObserver.observe(el));
+
+    /* ── Staggered card observer ──────────────────────────────────────── */
+    const cardObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          const cards = entry.target.closest('.audience-grid, .benefits-grid')
+            ? entry.target.closest('.audience-grid, .benefits-grid').querySelectorAll('.observe-card')
+            : [entry.target];
+          const idx = Array.from(cards).indexOf(entry.target);
+          const delay = Math.min(idx * 80, 400);
+          setTimeout(() => {
+            entry.target.classList.add('in');
+          }, delay);
+          cardObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.08, rootMargin: '0px 0px -30px 0px' });
+
+    document.querySelectorAll('.observe-card').forEach(el => cardObserver.observe(el));
+
+    /* ── SVG divider line draw ────────────────────────────────────────── */
+    const dividerObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('in');
+          dividerObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.5 });
+
+    document.querySelectorAll('.section-divider').forEach(el => dividerObserver.observe(el));
+
+    /* ── Pause animations on hidden tab ──────────────────────────────── */
+    document.addEventListener('visibilitychange', () => {
+      if (document.hidden) {
+        document.body.classList.add('paused');
+      } else {
+        document.body.classList.remove('paused');
+      }
+    });
+
+    /* ── Contact Form Submission ──────────────────────────────────────── */
+    const partnerForm = document.getElementById('partnerForm');
+    const partnerSubmitBtn = document.getElementById('partnerSubmitBtn');
+    const partnerFormMsg = document.getElementById('partnerFormMsg');
+
+    if (partnerForm) {
+      partnerForm.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        const name = document.getElementById('pf-name').value.trim();
+        const email = document.getElementById('pf-email').value.trim();
+        const phone = document.getElementById('pf-phone').value.trim();
+        const company = document.getElementById('pf-company').value.trim();
+        const message = document.getElementById('pf-message').value.trim();
+
+        if (!name || !email || !message) {
+          partnerFormMsg.className = 'form-message error';
+          partnerFormMsg.textContent = 'Please fill in your name, email, and enquiry details.';
+          return;
+        }
+
+        partnerSubmitBtn.disabled = true;
+        partnerSubmitBtn.textContent = 'Sending…';
+        partnerFormMsg.className = 'form-message';
+        partnerFormMsg.textContent = '';
+
+        try {
+          const res = await fetch('https://studio.b2botix.ai/api/leads', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ projectId: PROJECT_ID, name, email, phone, company, message })
+          });
+
+          if (res.ok) {
+            partnerFormMsg.className = 'form-message success';
+            partnerFormMsg.textContent = 'Thank you. Your partnership enquiry has been received. The Procon Ventures team will be in touch with relevant information and next steps.';
+            partnerForm.reset();
+          } else {
+            let errText = 'Something went wrong. Please try again or email proconventures@gmail.com directly.';
+            try {
+              const data = await res.json();
+              if (data && data.error) errText = data.error;
+            } catch (_) {}
+            partnerFormMsg.className = 'form-message error';
+            partnerFormMsg.textContent = errText;
+          }
+        } catch (err) {
+          partnerFormMsg.className = 'form-message error';
+          partnerFormMsg.textContent = 'Unable to send at the moment. Please email proconventures@gmail.com or call +91 9893202509.';
+        } finally {
+          partnerSubmitBtn.disabled = false;
+          partnerSubmitBtn.textContent = 'Submit Partnership Enquiry';
+        }
+      });
+    }
+
+    /* ── Reduced motion: pin final states ────────────────────────────── */
+    const reducedMotionMQ = window.matchMedia('(prefers-reduced-motion: reduce)');
+    function handleReducedMotion(e) {
+      if (e.matches) {
+        document.querySelectorAll('.observe-me, .observe-card, .section-divider').forEach(el => {
+          el.classList.add('in');
+        });
+        if (heroSection) heroSection.classList.add('hero-loaded');
+      }
+    }
+    reducedMotionMQ.addEventListener('change', handleReducedMotion);
+    handleReducedMotion(reducedMotionMQ);
+  </script>
+
+  <style>
+    /* Pause rule for visibility API */
+    body.paused *, body.paused *::before, body.paused *::after {
+      animation-play-state: paused !important;
+    }
+  </style>
+</body>
+</html>

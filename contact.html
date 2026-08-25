@@ -1,0 +1,1496 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Procon Ventures — Technical Consultation Enquiry</title>
+<meta name="description" content="Get in touch with Procon Ventures to request a technical consultation, application assessment, product demonstration, or dealer and distributor enquiry for PV WCS physical water conditioning.">
+<meta property="og:title" content="Contact Procon Ventures — Technical Consultation Enquiry">
+<meta property="og:description" content="Request a technical consultation, product demo, or dealer enquiry for PV WCS physical water conditioning.">
+<meta property="og:image" content="<!-- DEPLOY STEP: replace with absolute URL -->">
+<meta property="og:url" content="<!-- DEPLOY STEP: replace with absolute URL -->">
+<meta name="theme-color" content="#ff6900">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='4' fill='%23222222'/><path d='M8 16 C8 10 14 7 16 12 C18 7 24 10 24 16 C24 22 16 26 16 26 C16 26 8 22 8 16Z' fill='%23ff6900' opacity='0.9'/></svg>">
+<style>
+/* ============================================================
+   TOKENS
+   ============================================================ */
+:root {
+  --brand-bg: #222222;
+  --brand-fg: #e4e4e4;
+  --brand-accent: #ff6900;
+  --brand-accent-hover: #e65c00;
+  --brand-accent-muted: rgba(255,105,0,0.18);
+  --canvas: #1a1a1a;
+  --panel: #2a2a2a;
+  --panel-raised: #303030;
+  --border: rgba(228,228,228,0.10);
+  --border-strong: rgba(228,228,228,0.18);
+  --text-primary: #e4e4e4;
+  --text-secondary: rgba(228,228,228,0.62);
+  --text-muted: rgba(228,228,228,0.40);
+  --font-display: 'Georgia', 'Times New Roman', serif;
+  --font-body: 'Helvetica Neue', Arial, sans-serif;
+  --font-mono: 'Courier New', Courier, monospace;
+  --radius: 6px;
+  --radius-lg: 12px;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-out: cubic-bezier(0.4, 0, 0.2, 1);
+  --nav-h: 68px;
+}
+
+/* ============================================================
+   RESET & BASE
+   ============================================================ */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html {
+  overflow-x: clip;
+  scroll-behavior: smooth;
+  background: var(--canvas);
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+body {
+  overflow-x: clip;
+  background: var(--canvas);
+  min-height: 100vh;
+  opacity: 0;
+  animation: pageIn 0.55s var(--ease-out) forwards;
+}
+@keyframes pageIn { to { opacity: 1; } }
+
+a { color: inherit; text-decoration: none; }
+img { display: block; max-width: 100%; }
+button { cursor: pointer; border: none; background: none; font: inherit; }
+ul { list-style: none; }
+
+/* ============================================================
+   SKIP LINK
+   ============================================================ */
+.skip-link {
+  position: fixed;
+  top: -100px;
+  left: 1rem;
+  z-index: 9999;
+  background: var(--brand-accent);
+  color: #fff;
+  padding: 0.5rem 1rem;
+  border-radius: var(--radius);
+  font-weight: 700;
+  transition: top 0.2s;
+}
+.skip-link:focus { top: 1rem; }
+
+/* ============================================================
+   NAV
+   ============================================================ */
+#nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 900;
+  height: var(--nav-h);
+  display: flex;
+  align-items: center;
+  padding: 0 2rem;
+  background: transparent;
+  transition: background 0.4s var(--ease-out), box-shadow 0.4s var(--ease-out);
+}
+#nav.scrolled {
+  background: rgba(26,26,26,0.97);
+  box-shadow: 0 1px 0 var(--border);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+.nav-inner {
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+}
+.nav-logo-wrap {
+  flex-shrink: 0;
+  height: 44px;
+  display: flex;
+  align-items: center;
+}
+.nav-logo-wrap img {
+  height: 44px;
+  width: auto;
+  object-fit: contain;
+  display: block;
+}
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+.nav-item {
+  position: relative;
+}
+.nav-link {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 0.45rem 0.75rem;
+  font-size: 0.85rem;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  color: var(--text-secondary);
+  border-radius: var(--radius);
+  transition: color 0.2s, background 0.2s;
+  white-space: nowrap;
+}
+.nav-link:hover,
+.nav-link.active { color: var(--text-primary); background: rgba(255,105,0,0.08); }
+.nav-link.active { color: var(--brand-accent); }
+.nav-chevron {
+  width: 10px;
+  height: 10px;
+  opacity: 0.5;
+  transition: transform 0.2s;
+}
+.nav-item:hover .nav-chevron,
+.nav-item:focus-within .nav-chevron { transform: rotate(180deg); opacity: 1; }
+.nav-dropdown {
+  position: absolute;
+  top: calc(100% + 8px);
+  left: 50%;
+  transform: translateX(-50%);
+  min-width: 220px;
+  background: #1e1e1e;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-lg);
+  padding: 0.5rem;
+  opacity: 0;
+  pointer-events: none;
+  transform: translateX(-50%) translateY(-8px);
+  transition: opacity 0.22s var(--ease-out), transform 0.22s var(--ease-out);
+  box-shadow: 0 16px 48px rgba(0,0,0,0.45);
+}
+.nav-item:hover .nav-dropdown,
+.nav-item:focus-within .nav-dropdown {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateX(-50%) translateY(0);
+}
+.nav-dropdown a {
+  display: block;
+  padding: 0.55rem 1rem;
+  font-size: 0.83rem;
+  color: var(--text-secondary);
+  border-radius: var(--radius);
+  transition: color 0.15s, background 0.15s;
+}
+.nav-dropdown a:hover { color: var(--text-primary); background: var(--brand-accent-muted); }
+.nav-cta-btn {
+  margin-left: 0.75rem;
+  padding: 0.5rem 1.25rem;
+  background: var(--brand-accent);
+  color: #fff;
+  border-radius: var(--radius);
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  transition: background 0.2s, transform 0.2s;
+  white-space: nowrap;
+}
+.nav-cta-btn:hover { background: var(--brand-accent-hover); transform: translateY(-1px); }
+.nav-mobile-toggle {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  padding: 0.4rem;
+  border-radius: var(--radius);
+}
+.nav-mobile-toggle span {
+  display: block;
+  width: 22px;
+  height: 2px;
+  background: var(--text-primary);
+  border-radius: 2px;
+  transition: transform 0.25s, opacity 0.25s;
+}
+.nav-mobile-toggle.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+.nav-mobile-toggle.open span:nth-child(2) { opacity: 0; }
+.nav-mobile-toggle.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+.nav-mobile-panel {
+  display: none;
+  position: fixed;
+  top: var(--nav-h);
+  left: 0;
+  right: 0;
+  background: rgba(26,26,26,0.98);
+  border-top: 1px solid var(--border);
+  padding: 1.5rem 2rem 2rem;
+  z-index: 899;
+  backdrop-filter: blur(16px);
+}
+.nav-mobile-panel.open { display: block; }
+.nav-mobile-links { display: flex; flex-direction: column; gap: 0.25rem; }
+.nav-mobile-links a {
+  display: block;
+  padding: 0.65rem 0.75rem;
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  border-radius: var(--radius);
+  transition: color 0.15s, background 0.15s;
+}
+.nav-mobile-links a:hover { color: var(--text-primary); background: var(--brand-accent-muted); }
+.nav-mobile-links a.active { color: var(--brand-accent); }
+.nav-mobile-links .sub-link {
+  padding-left: 1.5rem;
+  font-size: 0.875rem;
+  opacity: 0.8;
+}
+.nav-mobile-cta {
+  margin-top: 1.25rem;
+  display: block;
+  text-align: center;
+  padding: 0.75rem 1.5rem;
+  background: var(--brand-accent);
+  color: #fff;
+  border-radius: var(--radius);
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+
+/* ============================================================
+   HERO
+   ============================================================ */
+.contact-hero {
+  position: relative;
+  min-height: 72vh;
+  display: flex;
+  align-items: flex-end;
+  padding-top: var(--nav-h);
+  overflow: hidden;
+}
+.contact-hero-bg {
+  position: absolute;
+  inset: 0;
+  background-image: url('assets/contact-hero-bg.jpg');
+  background-size: cover;
+  background-position: center;
+  z-index: 0;
+}
+.contact-hero-bg::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    160deg,
+    rgba(26,26,26,0.72) 0%,
+    rgba(26,26,26,0.55) 40%,
+    rgba(26,26,26,0.85) 80%,
+    rgba(26,26,26,0.97) 100%
+  );
+}
+.contact-hero-content {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 6rem 2rem 5rem;
+}
+.hero-kicker {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--brand-accent);
+  background: var(--brand-accent-muted);
+  border: 1px solid rgba(255,105,0,0.3);
+  border-radius: 100px;
+  padding: 0.3rem 0.9rem;
+  margin-bottom: 1.5rem;
+}
+.contact-hero h1 {
+  font-family: var(--font-display);
+  font-size: clamp(2.2rem, 5vw, 3.8rem);
+  font-weight: 400;
+  line-height: 1.18;
+  letter-spacing: -0.02em;
+  color: var(--text-primary);
+  max-width: 820px;
+  margin-bottom: 1.75rem;
+}
+.contact-hero h1 em {
+  font-style: normal;
+  color: var(--brand-accent);
+}
+.contact-hero-body {
+  max-width: 66ch;
+  color: var(--text-secondary);
+  font-size: 1.05rem;
+  line-height: 1.72;
+}
+.contact-hero-body p + p { margin-top: 1rem; }
+.hero-scroll-cue {
+  margin-top: 2.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  color: var(--text-muted);
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-family: var(--font-mono);
+}
+.hero-scroll-arrow {
+  width: 28px;
+  height: 28px;
+  border: 1px solid var(--border-strong);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  animation: arrowBob 2.4s ease-in-out infinite;
+}
+@keyframes arrowBob {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(4px); }
+}
+
+/* ============================================================
+   MARQUEE STRIP
+   ============================================================ */
+.marquee-strip {
+  background: var(--panel);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  overflow: hidden;
+  padding: 0.9rem 0;
+  position: relative;
+}
+.marquee-strip::before,
+.marquee-strip::after {
+  content: '';
+  position: absolute;
+  top: 0; bottom: 0;
+  width: 80px;
+  z-index: 2;
+}
+.marquee-strip::before { left: 0; background: linear-gradient(to right, var(--panel), transparent); }
+.marquee-strip::after { right: 0; background: linear-gradient(to left, var(--panel), transparent); }
+.marquee-track {
+  display: flex;
+  gap: 0;
+  width: max-content;
+  animation: marqueeScroll 34s linear infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .marquee-track { animation: none; }
+}
+@keyframes marqueeScroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+.marquee-item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0 2.5rem;
+  font-size: 0.78rem;
+  font-family: var(--font-mono);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+.marquee-dot {
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: var(--brand-accent);
+  flex-shrink: 0;
+}
+
+/* ============================================================
+   LAYOUT UTILITIES
+   ============================================================ */
+.section-wrap {
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+.section-kicker {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--brand-accent);
+  margin-bottom: 0.9rem;
+}
+.section-heading {
+  font-family: var(--font-display);
+  font-size: clamp(1.6rem, 3.2vw, 2.4rem);
+  font-weight: 400;
+  line-height: 1.22;
+  letter-spacing: -0.02em;
+  color: var(--text-primary);
+}
+.section-lede {
+  max-width: 60ch;
+  color: var(--text-secondary);
+  font-size: 1rem;
+  line-height: 1.68;
+  margin-top: 0.9rem;
+}
+
+/* ============================================================
+   CONTACT FORM SECTION
+   ============================================================ */
+.contact-form-section {
+  padding: 7rem 0 6rem;
+  background: var(--canvas);
+  position: relative;
+}
+.contact-form-section::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 50%; transform: translateX(-50%);
+  width: 1px;
+  height: 80px;
+  background: linear-gradient(to bottom, transparent, var(--border-strong));
+}
+.form-layout {
+  display: grid;
+  grid-template-columns: 1fr 420px;
+  gap: 5rem;
+  align-items: start;
+  margin-top: 3.5rem;
+}
+.form-intro-panel {}
+.form-intro-panel .section-heading { margin-bottom: 1.5rem; }
+.form-intro-body {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  line-height: 1.72;
+  margin-bottom: 2rem;
+}
+.enquiry-types {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  background: var(--border);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+.enquiry-type-item {
+  background: var(--panel);
+  padding: 1.1rem 1.4rem;
+  transition: background 0.2s;
+}
+.enquiry-type-item:hover { background: var(--panel-raised); }
+.enquiry-type-label {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--brand-accent);
+  margin-bottom: 0.35rem;
+}
+.enquiry-type-desc {
+  font-size: 0.88rem;
+  color: var(--text-secondary);
+  line-height: 1.55;
+}
+
+/* The form card */
+.form-card {
+  background: var(--panel);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-lg);
+  padding: 2.5rem 2rem;
+  position: sticky;
+  top: calc(var(--nav-h) + 1.5rem);
+  box-shadow: 0 24px 72px rgba(0,0,0,0.35);
+}
+.form-card-title {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 400;
+  color: var(--text-primary);
+  margin-bottom: 0.35rem;
+}
+.form-card-sub {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  margin-bottom: 1.75rem;
+  line-height: 1.5;
+}
+.form-fields { display: flex; flex-direction: column; gap: 1rem; }
+.field-row { display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; }
+.field-group { display: flex; flex-direction: column; gap: 0.4rem; }
+.field-group label {
+  font-size: 0.78rem;
+  font-family: var(--font-mono);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+.field-group label .req {
+  color: var(--brand-accent);
+  margin-left: 0.2rem;
+}
+.field-group input,
+.field-group select,
+.field-group textarea {
+  background: var(--canvas);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius);
+  color: var(--text-primary);
+  font: inherit;
+  font-size: 0.9rem;
+  padding: 0.65rem 0.85rem;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  width: 100%;
+  outline: none;
+  -webkit-appearance: none;
+  appearance: none;
+}
+.field-group select {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%23888' stroke-width='1.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 0.85rem center;
+  padding-right: 2.2rem;
+}
+.field-group input::placeholder,
+.field-group textarea::placeholder { color: var(--text-muted); }
+.field-group input:focus,
+.field-group select:focus,
+.field-group textarea:focus {
+  border-color: var(--brand-accent);
+  box-shadow: 0 0 0 3px rgba(255,105,0,0.14);
+}
+.field-group textarea { resize: vertical; min-height: 100px; }
+.form-submit-btn {
+  width: 100%;
+  padding: 0.875rem 1.5rem;
+  background: var(--brand-accent);
+  color: #fff;
+  border-radius: var(--radius);
+  font-size: 0.9rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  transition: background 0.2s, transform 0.2s, box-shadow 0.2s;
+  margin-top: 0.5rem;
+  text-shadow: none;
+}
+.form-submit-btn:hover:not(:disabled) {
+  background: var(--brand-accent-hover);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(255,105,0,0.32);
+}
+.form-submit-btn:disabled { opacity: 0.55; cursor: not-allowed; }
+.form-privacy {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  text-align: center;
+  margin-top: 0.85rem;
+  line-height: 1.45;
+}
+.form-message {
+  margin-top: 1rem;
+  padding: 0.85rem 1rem;
+  border-radius: var(--radius);
+  font-size: 0.88rem;
+  line-height: 1.5;
+  display: none;
+}
+.form-message.success {
+  display: block;
+  background: rgba(34,197,94,0.12);
+  border: 1px solid rgba(34,197,94,0.3);
+  color: #86efac;
+}
+.form-message.error {
+  display: block;
+  background: rgba(255,105,0,0.1);
+  border: 1px solid rgba(255,105,0,0.3);
+  color: #fca672;
+}
+
+/* ============================================================
+   CONTACT DETAILS SECTION
+   ============================================================ */
+.contact-details-section {
+  padding: 6rem 0;
+  background: var(--panel);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+.contact-details-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: start;
+  margin-top: 3rem;
+}
+.contact-info-intro { color: var(--text-secondary); font-size: 0.98rem; line-height: 1.7; }
+.contact-info-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  background: var(--border);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+.contact-info-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  background: var(--canvas);
+  padding: 1.2rem 1.4rem;
+  transition: background 0.2s;
+}
+.contact-info-card:hover { background: var(--panel-raised); }
+.contact-info-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radius);
+  background: var(--brand-accent-muted);
+  border: 1px solid rgba(255,105,0,0.25);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-top: 0.1rem;
+}
+.contact-info-icon svg { width: 16px; height: 16px; color: var(--brand-accent); }
+.contact-info-label {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin-bottom: 0.3rem;
+}
+.contact-info-value {
+  font-size: 0.92rem;
+  color: var(--text-primary);
+  line-height: 1.5;
+  word-break: break-all;
+}
+.contact-info-value a {
+  color: var(--brand-accent);
+  transition: color 0.2s;
+}
+.contact-info-value a:hover { color: var(--brand-accent-hover); }
+
+/* ============================================================
+   TRUST SIGNALS SECTION
+   ============================================================ */
+.trust-section {
+  padding: 7rem 0 6rem;
+  background: var(--canvas);
+  position: relative;
+  overflow: hidden;
+}
+.trust-bg-glow {
+  position: absolute;
+  top: -200px; right: -200px;
+  width: 600px; height: 600px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(255,105,0,0.05) 0%, transparent 70%);
+  pointer-events: none;
+}
+.trust-header {
+  max-width: 680px;
+  margin-bottom: 3.5rem;
+}
+.trust-lede {
+  color: var(--text-secondary);
+  font-size: 1rem;
+  line-height: 1.7;
+  margin-top: 0.9rem;
+}
+.trust-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+.trust-card {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 2rem 1.75rem;
+  position: relative;
+  overflow: hidden;
+  transition: border-color 0.3s, transform 0.3s, box-shadow 0.3s;
+  opacity: 0;
+  transform: translateY(24px);
+}
+.trust-card.in {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 0.55s var(--ease-out), transform 0.55s var(--ease-out),
+              border-color 0.3s, box-shadow 0.3s;
+}
+.trust-card:hover {
+  border-color: rgba(255,105,0,0.3);
+  transform: translateY(-3px);
+  box-shadow: 0 16px 48px rgba(0,0,0,0.3);
+}
+.trust-card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 2px;
+  background: linear-gradient(to right, transparent, rgba(255,105,0,0.5), transparent);
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+.trust-card:hover::before { opacity: 1; }
+.trust-card-number {
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  letter-spacing: 0.2em;
+  color: var(--brand-accent);
+  opacity: 0.7;
+  margin-bottom: 1rem;
+}
+.trust-card-title {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 400;
+  color: var(--text-primary);
+  margin-bottom: 0.75rem;
+  line-height: 1.35;
+}
+.trust-card-text {
+  font-size: 0.88rem;
+  color: var(--text-secondary);
+  line-height: 1.65;
+}
+.trust-cta-wrap {
+  margin-top: 3.5rem;
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.875rem 2rem;
+  background: var(--brand-accent);
+  color: #fff;
+  border-radius: var(--radius);
+  font-size: 0.88rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  text-shadow: none;
+  transition: background 0.2s, transform 0.2s, box-shadow 0.2s;
+}
+.btn-primary:hover {
+  background: var(--brand-accent-hover);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 28px rgba(255,105,0,0.35);
+}
+.btn-primary:focus-visible {
+  outline: 2px solid var(--brand-accent);
+  outline-offset: 3px;
+}
+.trust-note {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  font-family: var(--font-mono);
+  letter-spacing: 0.06em;
+}
+
+/* ============================================================
+   FOOTER
+   ============================================================ */
+.site-footer {
+  background: var(--panel);
+  border-top: 1px solid var(--border);
+  padding: 4rem 0 2rem;
+}
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr 1fr;
+  gap: 3rem;
+  margin-bottom: 3rem;
+}
+.footer-brand-col {}
+.footer-logo-wrap {
+  height: 36px;
+  margin-bottom: 1rem;
+}
+.footer-logo-wrap img {
+  height: 36px;
+  width: auto;
+  object-fit: contain;
+}
+.footer-tagline {
+  font-family: var(--font-display);
+  font-size: 0.92rem;
+  font-style: italic;
+  color: var(--text-secondary);
+  margin-bottom: 1.25rem;
+  line-height: 1.5;
+}
+.footer-contact-mini {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+.footer-contact-mini a,
+.footer-contact-mini span {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  transition: color 0.2s;
+  line-height: 1.4;
+}
+.footer-contact-mini a:hover { color: var(--brand-accent); }
+.footer-col-title {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin-bottom: 1rem;
+}
+.footer-col-links {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+.footer-col-links a {
+  font-size: 0.88rem;
+  color: var(--text-secondary);
+  transition: color 0.2s;
+}
+.footer-col-links a:hover { color: var(--brand-accent); }
+.footer-bottom {
+  border-top: 1px solid var(--border);
+  padding-top: 1.75rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+.footer-copy {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+.footer-legal {
+  display: flex;
+  gap: 1.25rem;
+}
+.footer-legal a {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  transition: color 0.2s;
+}
+.footer-legal a:hover { color: var(--text-secondary); }
+
+/* ============================================================
+   ANIMATIONS & OBSERVERS
+   ============================================================ */
+.reveal {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.6s var(--ease-out), transform 0.6s var(--ease-out);
+}
+.reveal.in { opacity: 1; transform: translateY(0); }
+
+/* ============================================================
+   RESPONSIVE
+   ============================================================ */
+@media (max-width: 1100px) {
+  .form-layout { grid-template-columns: 1fr; gap: 3rem; }
+  .form-card { position: static; }
+  .trust-grid { grid-template-columns: repeat(2, 1fr); }
+  .footer-grid { grid-template-columns: 1fr 1fr; gap: 2.5rem; }
+  .contact-details-grid { grid-template-columns: 1fr; gap: 2.5rem; }
+}
+@media (max-width: 768px) {
+  .nav-links, .nav-cta-btn { display: none; }
+  .nav-mobile-toggle { display: flex; }
+  #nav { padding: 0 1.25rem; }
+  .contact-hero-content { padding: 5rem 1.25rem 4rem; }
+  .contact-hero h1 { font-size: clamp(1.8rem, 7vw, 2.6rem); }
+  .section-wrap { padding: 0 1.25rem; }
+  .trust-grid { grid-template-columns: 1fr; }
+  .footer-grid { grid-template-columns: 1fr; gap: 2rem; }
+  .footer-bottom { flex-direction: column; align-items: flex-start; }
+  .form-layout { gap: 2.5rem; }
+  .field-row { grid-template-columns: 1fr; }
+  .contact-form-section { padding: 5rem 0 4.5rem; }
+  .trust-section { padding: 5rem 0 4rem; }
+  .contact-details-section { padding: 4.5rem 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-delay: 0ms !important;
+    transition-duration: 0.01ms !important;
+  }
+  body { opacity: 1; }
+  .trust-card, .reveal { opacity: 1; transform: none; }
+  .hero-scroll-arrow { animation: none; }
+}
+@media (pointer: coarse) {
+  .btn-primary, .form-submit-btn, .nav-cta-btn {
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+}
+</style>
+</head>
+<body>
+
+<a href="#main" class="skip-link">Skip to main content</a>
+
+<!-- ============================================================
+     NAV
+     ============================================================ -->
+<nav id="nav" aria-label="Main navigation">
+  <div class="nav-inner">
+    <a href="/" class="nav-logo-wrap" aria-label="PV WCS by Procon Ventures — Home">
+      <img src="https://www.proconventurespl.com/wp-content/uploads/2025/09/7939682.png" alt="Procon Ventures logo" width="120" height="44">
+    </a>
+    <ul class="nav-links" role="list">
+      <li class="nav-item">
+        <a href="/how-it-works" class="nav-link">How It Works</a>
+      </li>
+      <li class="nav-item">
+        <a href="/applications" class="nav-link">Applications</a>
+      </li>
+      <li class="nav-item">
+        <a href="/why-pv-wcs" class="nav-link">Why PV WCS</a>
+      </li>
+      <li class="nav-item">
+        <a href="/partners" class="nav-link">Partners</a>
+      </li>
+      <li class="nav-item">
+        <a href="/resources" class="nav-link">Resources</a>
+      </li>
+      <li class="nav-item">
+        <a href="/insights" class="nav-link">Insights</a>
+      </li>
+    </ul>
+    <a href="#contact-form-anchor" class="nav-cta-btn">Get a Consultation</a>
+    <button class="nav-mobile-toggle" aria-label="Open navigation menu" aria-expanded="false" id="mobileToggle">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- Mobile nav panel -->
+<div class="nav-mobile-panel" id="mobilePanelNav" aria-hidden="true">
+  <nav class="nav-mobile-links" aria-label="Mobile navigation">
+    <a href="/how-it-works">How It Works</a>
+    <a href="/applications">Applications</a>
+    <a href="/why-pv-wcs">Why PV WCS</a>
+    <a href="/partners">Partners</a>
+    <a href="/resources">Resources</a>
+    <a href="/insights">Insights</a>
+    <a href="/contact" class="active">Contact</a>
+    <a href="#contact-form-anchor" class="nav-mobile-cta" style="margin-top:1rem;">Request a Technical Consultation</a>
+  </nav>
+</div>
+
+<!-- ============================================================
+     MAIN
+     ============================================================ -->
+<main id="main" tabindex="-1">
+
+  <!-- HERO -->
+  <section class="contact-hero" aria-labelledby="hero-heading">
+    <div class="contact-hero-bg" aria-hidden="true"></div>
+    <div class="contact-hero-content">
+      <div class="hero-kicker">Technical Enquiries</div>
+      <h1 id="hero-heading">
+        Find Out If <em>PV WCS</em> Is Right<br>for Your System
+      </h1>
+      <div class="contact-hero-body">
+        <p>Every water system is different. Pipe configuration, water hardness levels, operating temperatures, flow rates, and the type of equipment involved all influence whether physical water conditioning is appropriate for your application.</p>
+        <p>Before recommending PV WCS, our technical team conducts an application-specific assessment. If you are dealing with scale formation in cooling towers, heat exchangers, boilers, or HVAC pipelines, or if you are evaluating alternatives to chemical dosing and salt-based softeners, the right starting point is a direct technical conversation.</p>
+        <p>Use the form below to request a technical consultation, arrange a product demonstration, download a technical brochure, or enquire about dealer and distributor partnership opportunities. A member of the Procon Ventures team will respond with a focused, application-relevant reply.</p>
+      </div>
+      <div class="hero-scroll-cue" aria-hidden="true">
+        <div class="hero-scroll-arrow">
+          <svg width="10" height="10" viewBox="0 0 10 10" fill="none" aria-hidden="true">
+            <path d="M5 2v6M2 6l3 3 3-3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        Submit your enquiry below
+      </div>
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee-strip" aria-hidden="true" role="presentation">
+    <div class="marquee-track">
+      <!-- first set -->
+      <div class="marquee-item"><span class="marquee-dot"></span>Technical Consultation</div>
+      <div class="marquee-item"><span class="marquee-dot"></span>Application Assessment</div>
+      <div class="marquee-item"><span class="marquee-dot"></span>Product Demonstration</div>
+      <div class="marquee-item"><span class="marquee-dot"></span>Scale Prevention</div>
+      <div class="marquee-item"><span class="marquee-dot"></span>Cooling Towers</div>
+      <div class="marquee-item"><span class="marquee-dot"></span>Heat Exchangers</div>
+      <div class="marquee-item"><span class="marquee-dot"></span>HVAC Pipelines</div>
+      <div class="marquee-item"><span class="marquee-dot"></span>Dealer Enquiries</div>
+      <div class="marquee-item"><span class="marquee-dot"></span>Chemical-Free Conditioning</div>
+      <div class="marquee-item"><span class="marquee-dot"></span>5-Year Warranty</div>
+      <div class="marquee-item"><span class="marquee-dot"></span>Boiler Systems</div>
+      <div class="marquee-item"><span class="marquee-dot"></span>Food Processing</div>
+      <!-- duplicate for seamless loop -->
+      <div class="marquee-item"><span class="marquee-dot"></span>Technical Consultation</div>
+      <div class="marquee-item"><span class="marquee-dot"></span>Application Assessment</div>
+      <div class="marquee-item"><span class="marquee-dot"></span>Product Demonstration</div>
+      <div class="marquee-item"><span class="marquee-dot"></span>Scale Prevention</div>
+      <div class="marquee-item"><span class="marquee-dot"></span>Cooling Towers</div>
+      <div class="marquee-item"><span class="marquee-dot"></span>Heat Exchangers</div>
+      <div class="marquee-item"><span class="marquee-dot"></span>HVAC Pipelines</div>
+      <div class="marquee-item"><span class="marquee-dot"></span>Dealer Enquiries</div>
+      <div class="marquee-item"><span class="marquee-dot"></span>Chemical-Free Conditioning</div>
+      <div class="marquee-item"><span class="marquee-dot"></span>5-Year Warranty</div>
+      <div class="marquee-item"><span class="marquee-dot"></span>Boiler Systems</div>
+      <div class="marquee-item"><span class="marquee-dot"></span>Food Processing</div>
+    </div>
+  </div>
+
+  <!-- CONTACT FORM -->
+  <section class="contact-form-section" id="contact-form-anchor" aria-labelledby="form-section-heading">
+    <div class="section-wrap">
+      <div class="form-layout">
+        <!-- Left: intro + enquiry types -->
+        <div class="form-intro-panel">
+          <div class="section-kicker">Enquiry Form</div>
+          <h2 class="section-heading" id="form-section-heading">Submit Your Enquiry</h2>
+          <p class="form-intro-body">
+            Please complete all relevant fields so our technical team can direct your enquiry appropriately and respond with information that is specific to your application and industry. Fields marked as required must be completed before submission. All enquiries are treated as confidential. Procon Ventures does not share submitted information with third parties.
+          </p>
+
+          <div class="enquiry-types" role="list">
+            <div class="enquiry-type-item" role="listitem">
+              <div class="enquiry-type-label">Technical Consultation</div>
+              <div class="enquiry-type-desc">An application assessment to determine whether PV WCS is suited to your water system, equipment type, and operating conditions.</div>
+            </div>
+            <div class="enquiry-type-item" role="listitem">
+              <div class="enquiry-type-label">Product Demonstration</div>
+              <div class="enquiry-type-desc">A direct demonstration of PV WCS, its operating principle, and its physical conditioning mechanism.</div>
+            </div>
+            <div class="enquiry-type-item" role="listitem">
+              <div class="enquiry-type-label">Technical Brochure or Guide</div>
+              <div class="enquiry-type-desc">Request product documentation, technical specifications, or application guides for PV WCS.</div>
+            </div>
+            <div class="enquiry-type-item" role="listitem">
+              <div class="enquiry-type-label">Dealer or Distributor Partnership</div>
+              <div class="enquiry-type-desc">Enquire about joining the Procon Ventures dealer and distributor network for your region or industry segment.</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: the form card -->
+        <div class="form-card">
+          <div class="form-card-title">Start the conversation</div>
+          <div class="form-card-sub">Our team responds with application-specific, focused information — not a generic product brochure.</div>
+          <form id="contactForm" novalidate>
+            <div class="form-fields">
+              <div class="field-row">
+                <div class="field-group">
+                  <label for="f-name">Full Name <span class="req" aria-hidden="true">*</span></label>
+                  <input type="text" id="f-name" name="name" placeholder="Your full name" required autocomplete="name">
+                </div>
+                <div class="field-group">
+                  <label for="f-company">Company <span class="req" aria-hidden="true">*</span></label>
+                  <input type="text" id="f-company" name="company" placeholder="Organisation name" required autocomplete="organization">
+                </div>
+              </div>
+              <div class="field-row">
+                <div class="field-group">
+                  <label for="f-email">Email Address <span class="req" aria-hidden="true">*</span></label>
+                  <input type="email" id="f-email" name="email" placeholder="you@company.com" required autocomplete="email">
+                </div>
+                <div class="field-group">
+                  <label for="f-phone">Phone Number</label>
+                  <input type="tel" id="f-phone" name="phone" placeholder="+91 XXXXX XXXXX" autocomplete="tel">
+                </div>
+              </div>
+              <div class="field-group">
+                <label for="f-role">Your Role or Job Title</label>
+                <input type="text" id="f-role" name="role" placeholder="e.g. Maintenance Manager, Facilities Director" autocomplete="organization-title">
+              </div>
+              <div class="field-group">
+                <label for="f-industry">Industry or Application Type</label>
+                <input type="text" id="f-industry" name="industry" placeholder="e.g. Cooling towers, HVAC, Food processing, Healthcare">
+              </div>
+              <div class="field-group">
+                <label for="f-enquiry">Enquiry Type <span class="req" aria-hidden="true">*</span></label>
+                <select id="f-enquiry" name="enquiryType" required>
+                  <option value="" disabled selected>Select enquiry type…</option>
+                  <option value="Technical Consultation">Technical Consultation</option>
+                  <option value="Product Demo">Product Demo</option>
+                  <option value="Brochure or Guide">Brochure or Guide</option>
+                  <option value="Dealer or Distributor Enquiry">Dealer or Distributor Enquiry</option>
+                </select>
+              </div>
+              <div class="field-group">
+                <label for="f-message">Your Message</label>
+                <textarea id="f-message" name="message" placeholder="Describe your current water system challenge, application, or question…" rows="4"></textarea>
+              </div>
+            </div>
+            <button type="submit" class="form-submit-btn" id="submitBtn">Request a Technical Consultation</button>
+            <div class="form-privacy" aria-live="polite">
+              All enquiries are confidential. Procon Ventures does not share your information with third parties.
+            </div>
+            <div class="form-message" id="formMsg" role="alert" aria-live="assertive"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT DETAILS -->
+  <section class="contact-details-section" aria-labelledby="contact-details-heading">
+    <div class="section-wrap">
+      <div class="contact-details-grid">
+        <div>
+          <div class="section-kicker">Direct Contact</div>
+          <h2 class="section-heading" id="contact-details-heading">Contact Procon Ventures Directly</h2>
+          <p class="contact-info-intro" style="margin-top:1rem;">
+            Prefer to reach us by phone or email? Use the details below to get in touch with the Procon Ventures team directly. For technical enquiries, including application assessments and product questions about PV WCS, email is the most efficient first point of contact.
+          </p>
+        </div>
+        <div class="contact-info-cards">
+          <div class="contact-info-card">
+            <div class="contact-info-icon" aria-hidden="true">
+              <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M2.5 5.5A1 1 0 013.5 4.5h13a1 1 0 011 1v9a1 1 0 01-1 1h-13a1 1 0 01-1-1v-9z"/>
+                <path d="M17 5.5L10 11 3 5.5"/>
+              </svg>
+            </div>
+            <div>
+              <div class="contact-info-label">Email</div>
+              <div class="contact-info-value"><a href="mailto:proconventures@gmail.com">proconventures@gmail.com</a></div>
+            </div>
+          </div>
+          <div class="contact-info-card">
+            <div class="contact-info-icon" aria-hidden="true">
+              <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 5.5A1.5 1.5 0 014.5 4h1.379a1 1 0 01.95.684l.816 2.447a1 1 0 01-.23 1.04L6.1 9.487a11.037 11.037 0 005.414 5.414l1.316-1.316a1 1 0 011.04-.23l2.447.816A1 1 0 0117 15.12V16.5A1.5 1.5 0 0115.5 18C8.044 18 2 11.956 2 4.5A1.5 1.5 0 013 5.5z"/>
+              </svg>
+            </div>
+            <div>
+              <div class="contact-info-label">Phone</div>
+              <div class="contact-info-value"><a href="tel:+919893202509">+91 9893202509</a></div>
+            </div>
+          </div>
+          <div class="contact-info-card">
+            <div class="contact-info-icon" aria-hidden="true">
+              <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M10 2C6.686 2 4 4.686 4 8c0 5 6 10 6 10s6-5 6-10c0-3.314-2.686-6-6-6z"/>
+                <circle cx="10" cy="8" r="2"/>
+              </svg>
+            </div>
+            <div>
+              <div class="contact-info-label">Address</div>
+              <div class="contact-info-value">1916, Scheme No. 114, Part 1,<br>Niranjanpur Road, Indore,<br>Madhya Pradesh, 452001, India</div>
+            </div>
+          </div>
+          <div class="contact-info-card">
+            <div class="contact-info-icon" aria-hidden="true">
+              <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="10" cy="10" r="8"/>
+                <path d="M10 2a14 14 0 010 16M2 10h16"/>
+              </svg>
+            </div>
+            <div>
+              <div class="contact-info-label">Website</div>
+              <div class="contact-info-value"><a href="https://www.proconventurespl.com" target="_blank" rel="noopener noreferrer">proconventurespl.com</a></div>
+            </div>
+          </div>
+          <div class="contact-info-card">
+            <div class="contact-info-icon" aria-hidden="true">
+              <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="4" width="16" height="12" rx="2"/>
+                <path d="M8 8l5 3-5 3V8z" fill="currentColor" stroke="none"/>
+              </svg>
+            </div>
+            <div>
+              <div class="contact-info-label">YouTube Channel</div>
+              <div class="contact-info-value"><a href="https://www.youtube.com/@proconventures" target="_blank" rel="noopener noreferrer">@proconventures</a></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUST SIGNALS -->
+  <section class="trust-section" aria-labelledby="trust-heading">
+    <div class="trust-bg-glow" aria-hidden="true"></div>
+    <div class="section-wrap">
+      <div class="trust-header">
+        <div class="section-kicker">What to Expect</div>
+        <h2 class="section-heading" id="trust-heading">What to Expect When You Work With Procon Ventures</h2>
+        <p class="trust-lede">PV WCS is a physical water conditioning system, not a chemical programme or a salt-based softener. That means the way we approach an enquiry is also different from a conventional water treatment supplier. Our starting point is always your application, not a generic product pitch.</p>
+      </div>
+
+      <div class="trust-grid">
+        <div class="trust-card" style="transition-delay:0ms">
+          <div class="trust-card-number">01</div>
+          <div class="trust-card-title">Application-Specific Assessment</div>
+          <div class="trust-card-text">Every enquiry begins with an assessment of your water system, equipment type, operating conditions, and current maintenance challenges. PV WCS recommendations are made on the basis of technical fit, not volume.</div>
+        </div>
+        <div class="trust-card" style="transition-delay:80ms">
+          <div class="trust-card-number">02</div>
+          <div class="trust-card-title">5-Year Product Warranty</div>
+          <div class="trust-card-text">PV WCS carries a 5-Year Product Warranty, reflecting the durability and reliability of the physical conditioning units and the confidence Procon Ventures places in the technology.</div>
+        </div>
+        <div class="trust-card" style="transition-delay:160ms">
+          <div class="trust-card-number">03</div>
+          <div class="trust-card-title">Expert Technical Support</div>
+          <div class="trust-card-text">Access to expert technical support is part of the PV WCS offering. Whether your question is about installation integration, system configuration, or ongoing performance, technical guidance is available from the Procon Ventures team.</div>
+        </div>
+        <div class="trust-card" style="transition-delay:240ms">
+          <div class="trust-card-number">04</div>
+          <div class="trust-card-title">Chemical-Free and Low-Maintenance by Design</div>
+          <div class="trust-card-text">Because PV WCS requires no chemical dosing and no salt consumables, there are no recurring chemical handling obligations and no consumable refill cycles to manage. The ongoing commitment from your side is minimal.</div>
+        </div>
+        <div class="trust-card" style="transition-delay:320ms">
+          <div class="trust-card-number">05</div>
+          <div class="trust-card-title">Consultative, Not Prescriptive</div>
+          <div class="trust-card-text">If PV WCS is not the right fit for your application, we will tell you. Outcomes from physical water conditioning are application-dependent, and Procon Ventures does not overstate what the technology delivers in conditions where it is not suited.</div>
+        </div>
+      </div>
+
+      <div class="trust-cta-wrap">
+        <a href="#contact-form-anchor" class="btn-primary">
+          Request a Technical Consultation
+          <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+            <path d="M2 7h10M8 4l4 3-4 3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+        <span class="trust-note">No obligation. Application-specific response.</span>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============================================================
+     FOOTER
+     ============================================================ -->
+<footer class="site-footer" role="contentinfo">
+  <div class="section-wrap">
+    <div class="footer-grid">
+      <div class="footer-brand-col">
+        <div class="footer-logo-wrap">
+          <img src="https://www.proconventurespl.com/wp-content/uploads/2025/09/7939682.png" alt="Procon Ventures logo" width="100" height="36">
+        </div>
+        <div class="footer-tagline">Don't Fight Hard Water.<br>Change Its Behaviour.</div>
+        <div class="footer-contact-mini">
+          <a href="mailto:proconventures@gmail.com">proconventures@gmail.com</a>
+          <a href="tel:+919893202509">+91 9893202509</a>
+          <span>1916, Scheme No. 114, Part 1, Niranjanpur Road,<br>Indore, MP 452001, India</span>
+        </div>
+      </div>
+      <div>
+        <div class="footer-col-title">Solutions</div>
+        <div class="footer-col-links">
+          <a href="/how-it-works">How It Works</a>
+          <a href="/applications">Applications</a>
+          <a href="/why-pv-wcs">Why PV WCS</a>
+          <a href="/resources">Technical Resources</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-col-title">Company</div>
+        <div class="footer-col-links">
+          <a href="/partners">Partners</a>
+          <a href="/insights">Insights</a>
+          <a href="/contact">Contact</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-col-title">Follow</div>
+        <div class="footer-col-links">
+          <a href="https://www.youtube.com/@proconventures" target="_blank" rel="noopener noreferrer">YouTube Channel</a>
+          <a href="https://www.youtube.com/watch?v=rzA779utrKQ" target="_blank" rel="noopener noreferrer">PV WCS Overview</a>
+          <a href="https://www.youtube.com/watch?v=54VoBIFJywM" target="_blank" rel="noopener noreferrer">Installation Demo</a>
+          <a href="https://www.proconventurespl.com" target="_blank" rel="noopener noreferrer">Main Website</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-copy">
+        &copy; 2025 Procon Ventures. PV WCS is a physical water conditioning system.<br>
+        Results are application-dependent. All technical claims are based on published research and field testing.
+      </div>
+      <nav class="footer-legal" aria-label="Legal links">
+        <a href="/privacy">Privacy Policy</a>
+        <a href="/terms">Terms of Use</a>
+      </nav>
+    </div>
+  </div>
+</footer>
+
+<!-- ============================================================
+     SCRIPTS
+     ============================================================ -->
+<script>
+const PROJECT_ID = "procon-ventures";
+
+/* ── Nav scroll behaviour ── */
+(function () {
+  const nav = document.getElementById('nav');
+  let ticking = false;
+  function updateNav () {
+    nav.classList.toggle('scrolled', window.scrollY > 20);
+    ticking = false;
+  }
+  window.addEventListener('scroll', function () {
+    if (!ticking) { requestAnimationFrame(updateNav); ticking = true; }
+  }, { passive: true });
+  updateNav();
+})();
+
+/* ── Mobile nav toggle ── */
+(function () {
+  const toggle = document.getElementById('mobileToggle');
+  const panel  = document.getElementById('mobilePanelNav');
+  toggle.addEventListener('click', function () {
+    const open = !panel.classList.contains('open');
+    panel.classList.toggle('open', open);
+    toggle.classList.toggle('open', open);
+    toggle.setAttribute('aria-expanded', String(open));
+    panel.setAttribute('aria-hidden', String(!open));
+  });
+  // close on outside click
+  document.addEventListener('click', function (e) {
+    if (!toggle.contains(e.target) && !panel.contains(e.target)) {
+      panel.classList.remove('open');
+      toggle.classList.remove('open');
+      toggle.setAttribute('aria-expanded', 'false');
+      panel.setAttribute('aria-hidden', 'true');
+    }
+  });
+})();
+
+/* ── Scroll reveal (IntersectionObserver) ── */
+(function () {
+  const observer = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('in');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.1 });
+
+  document.querySelectorAll('.trust-card, .reveal').forEach(function (el) {
+    observer.observe(el);
+  });
+})();
+
+/* ── Contact form submission ── */
+(function () {
+  const form     = document.getElementById('contactForm');
+  const btn      = document.getElementById('submitBtn');
+  const msgEl    = document.getElementById('formMsg');
+
+  function showMsg (text, type) {
+    msgEl.textContent = text;
+    msgEl.className = 'form-message ' + type;
+  }
+
+  form.addEventListener('submit', async function (e) {
+    e.preventDefault();
+
+    // Basic HTML5 validation
+    if (!form.checkValidity()) {
+      form.reportValidity();
+      return;
+    }
+
+    const name        = document.getElementById('f-name').value.trim();
+    const company     = document.getElementById('f-company').value.trim();
+    const email       = document.getElementById('f-email').value.trim();
+    const phone       = document.getElementById('f-phone').value.trim();
+    const role        = document.getElementById('f-role').value.trim();
+    const industry    = document.getElementById('f-industry').value.trim();
+    const enquiryType = document.getElementById('f-enquiry').value;
+    const message     = [
+      role    ? 'Role: ' + role : '',
+      industry ? 'Industry/Application: ' + industry : '',
+      enquiryType ? 'Enquiry Type: ' + enquiryType : '',
+      document.getElementById('f-message').value.trim()
+    ].filter(Boolean).join('\n\n');
+
+    btn.disabled = true;
+    btn.textContent = 'Sending…';
+    msgEl.className = 'form-message';
+
+    try {
+      const res = await fetch('https://studio.b2botix.ai/api/leads', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          projectId: PROJECT_ID,
+          name:      name,
+          email:     email,
+          phone:     phone,
+          company:   company,
+          message:   message
+        })
+      });
+
+      if (res.ok) {
+        showMsg('Thank you. A member of the Procon Ventures technical team will review your enquiry and respond with application-specific information.', 'success');
+        form.reset();
+      } else {
+        let errText = 'Something went wrong. Please try again or email us directly at proconventures@gmail.com.';
+        try {
+          const data = await res.json();
+          if (data && data.error) errText = data.error;
+        } catch (_) {}
+        showMsg(errText, 'error');
+      }
+    } catch (err) {
+      showMsg('Unable to send. Please check your connection or email us directly at proconventures@gmail.com.', 'error');
+    } finally {
+      btn.disabled = false;
+      btn.textContent = 'Request a Technical Consultation';
+    }
+  });
+})();
+
+/* ── Pause looping animations when tab hidden ── */
+(function () {
+  function applyPause (hidden) {
+    document.body.classList.toggle('paused', hidden);
+  }
+  document.addEventListener('visibilitychange', function () {
+    applyPause(document.hidden);
+  });
+})();
+</script>
+</body>
+</html>
